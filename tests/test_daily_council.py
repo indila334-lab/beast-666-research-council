@@ -59,7 +59,7 @@ class DailyCouncilTests(unittest.TestCase):
         self.assertIn("original position", reply)
         self.assertIn("another position", reply)
         synth = stage_prompt(topic, sources, "coordinator", "synthesis", "own", "other")
-        self.assertIn("NOT A THIRD INDEPENDENT VOTE", synth)
+        self.assertIn("NOT an independent third voter", synth)
 
     def test_inert_report_and_unverified_label(self):
         output = render_answer("Qwen", "```bash\nrm -rf /\n```", "opening", {"model": "Qwen"})
