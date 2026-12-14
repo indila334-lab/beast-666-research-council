@@ -21,8 +21,8 @@ MAX_QUESTION_CHARS = 400
 MAX_FOLLOWUP_CHARS = 400
 VALID_DATE = re.compile(r"20\d\d-\d\d-\d\d\Z")
 NEXT_LINE = re.compile(
-    r"(?im)^\s*(?:\*{0,2})(?:NEXT QUESTION|NEXT CHECK|NEXT TEST|FURTHER CHECK|DECISIVE TEST)"
-    r"(?:\*{0,2})\s*:\s*(.+)$"
+    r"(?im)^\s*\*{0,2}(?:NEXT QUESTION|NEXT CHECK|NEXT TEST|FURTHER CHECK|DECISIVE TEST)"
+    r"\s*:\*{0,2}\s*(\S[^\n]*)"
 )
 
 
