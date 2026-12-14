@@ -49,8 +49,7 @@ def build_prompt(question: str, claims: list[dict], role: str) -> str:
         "Make no supernatural assertions as fact. "
         "Answer in FOUR concise lines: 1) VERDICT, 2) WHAT EXISTS, "
         "3) STRONGEST OBJECTION, 4) WHAT PRIMARY SOURCE TO CHECK NEXT.\n"
-        "Question: Does the existence of sanctions-based payment blocks by itself prove "
-        "the universal economic restriction in Revelation 13 has been fulfilled?\n"
+        "Question and scope: " + question.strip()[:720] + "\n"
         "Relevant starting context: " + selected + "\n"
         "Your four lines: "
     )
