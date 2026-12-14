@@ -23,6 +23,30 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 -m py_compile scripts/chat_bridge.py
+      - name: Smoke test deployed web interface and APIs
+        run: |
+          python3 - <<'PY'
+          import json, urllib.request, urllib.error, subprocess, re
+          base = "https://research-council-chat.indila334-council.workers.dev"
+          def get(path):
+              req = urllib.request.Request(base + path, headers={"User-Agent": "CouncilSmoke"})
+              with urllib.request.urlopen(req, timeout=30) as r:
+                  return r.read().decode("utf-8")
+          html = get("/")
+          assert "Круглый стол" in html and 'id="message"' in html and "requestSubmit" in html
+          script = re.search(r"<script>(.*?)</script>", html, re.S).group(1)
+          subprocess.run(["node", "--check"], input=script, text=True, check=True)
+          assert isinstance(json.loads(get("/api/questions")), list)
+          assert isinstance(json.loads(get("/api/comments")), list)
+          req = urllib.request.Request(base + "/api/questions", data=b'{"message":""}', method="POST",
+              headers={"Content-Type": "application/json", "Origin": base, "User-Agent": "CouncilSmoke"})
+          try:
+              urllib.request.urlopen(req, timeout=30)
+              raise AssertionError("Invalid message unexpectedly accepted")
+          except urllib.error.HTTPError as e:
+              assert e.code == 400, e.code
+          print("PUBLIC_CHAT_HTTP_SMOKE_OK")
+          PY
       - run: python3 scripts/chat_bridge.py sync
   local-answer:
     needs: sync
