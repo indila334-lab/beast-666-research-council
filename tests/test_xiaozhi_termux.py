@@ -18,10 +18,10 @@ class TermuxReadOnlyMCPTests(unittest.TestCase):
         self.assertEqual(r["result"]["protocolVersion"], "2025-03-26")
         self.assertIn("tools", r["result"]["capabilities"])
 
-    def test_only_two_read_tools_discoverable(self):
+    def test_three_read_tools_discoverable(self):
         r = m.dispatch({"jsonrpc": "2.0", "id": 2, "method": "tools/list"})
         self.assertEqual(set(x["name"] for x in r["result"]["tools"]),
-                         {"get_latest_council_debate", "get_research_agenda"})
+                         {"get_latest_council_debate", "get_research_agenda", "get_council_memory"})
         self.assertEqual(m.dispatch({"jsonrpc": "2.0", "method": "notifications/initialized"}), None)
 
     def test_tool_call_returns_a_real_structured_reply(self):
@@ -33,6 +33,15 @@ class TermuxReadOnlyMCPTests(unittest.TestCase):
                             "params": {"name": "get_latest_council_debate", "arguments": {}}})
         self.assertFalse(r["result"]["isError"])
         self.assertIn("unverified_model_synthesis", r["result"]["content"][0]["text"])
+
+    def test_council_memory_is_retrieved_as_data(self):
+        expected = {"status": "ok", "snapshot_latest_day": "2026-12-14",
+                    "recent_debates": [{"topic": "identity-payment"}]}
+        with patch.dict(m.FUNCS, {"get_council_memory": lambda: expected}):
+            r = m.dispatch({"jsonrpc": "2.0", "id": 8, "method": "tools/call",
+                            "params": {"name": "get_council_memory", "arguments": {}}})
+        self.assertFalse(r["result"]["isError"])
+        self.assertIn("identity-payment", r["result"]["content"][0]["text"])
 
     def test_no_write_tool_and_reject_unexpected_arguments(self):
         r = m.dispatch({"jsonrpc": "2.0", "id": 4,
