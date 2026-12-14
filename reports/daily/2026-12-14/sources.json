@@ -1,0 +1,20 @@
+[
+  {
+    "url": "https://openid.net/specs/openid-4-verifiable-presentations-1_0.html",
+    "retrieved_at_utc": "2026-12-14T15:21:35.291322+00:00",
+    "status": "unavailable",
+    "sha256": null,
+    "excerpt": "",
+    "error": "ValueError: source above maximum byte limit"
+  },
+  {
+    "url": "https://digital-strategy.ec.europa.eu/en/policies/eudi-regulation",
+    "retrieved_at_utc": "2026-12-14T15:21:35.291322+00:00",
+    "status": "retrieved_unreviewed",
+    "sha256": "5bdd1f6f1f5231b6b06fb2f72d8405765f44f4b5db82542e884eb911f5bf36cb",
+    "excerpt": "European Digital Identity (EUDI) Regulation | Shaping Europe’s digital future\nFrom digital identification to digital Wallet\nMain benefits of the EU Digital Identity Wallets\nThe European Digital Identity (EUDI) Regulation will revolutionise digital identity in the EU by enabling the creation of a universal, trustworthy, and secure European digital identity wallet.\nFrom digital identification to digital Wallet\nThe European Digital Identity Cooperation Group supports the implementation of the EUDI Regulation, provides guidance to the Commission, and engages with the Commission and other relevant stakeholders to develop a common Union Toolbox.",
+    "error": null,
+    "final_url": "https://digital-strategy.ec.europa.eu/en/policies/eudi-regulation",
+    "http_date": "Mon, 14 Dec 2026 15:21:35 GMT"
+  }
+]
