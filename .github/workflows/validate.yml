@@ -21,3 +21,5 @@ jobs:
         run: python3 scripts/validate.py
       - name: Unit tests
         run: python3 -m unittest discover -s tests -v
+      - name: Check durable memory matches actual completed reports
+        run: python3 scripts/build_council_memory.py --check
