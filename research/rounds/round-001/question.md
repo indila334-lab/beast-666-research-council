@@ -11,3 +11,5 @@ Do not accuse any living person of being a supernatural figure. Do not invent ac
 This is a blind round: each model must answer without reading the other model's report. Initial outputs are provisional, not validated factual claims.
 
 SECOND INDEPENDENT PASS: stronger 1.5B/1.7B open models; produce a compact original answer, not the prompt itself, and flag unverified sources.
+
+FOURTH PASS: corrected SmolLM2 1.7B download revision; compare new original four-line reasoning with Qwen's independent output.
