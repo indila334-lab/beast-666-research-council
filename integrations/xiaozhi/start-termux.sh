@@ -53,11 +53,12 @@ PY
 echo
 echo "Сейчас вставь ПОЛНЫЙ секретный wss:// адрес из XiaoZhi → Кубик → Extensions → MCP Endpoint."
 echo "Он НЕ будет отображаться при вводе и НЕ будет сохранён в файл или GitHub."
+echo "Не используй ключ, который уже был опубликован в чате: сначала отзови его через XiaoZhi/поддержку и возьми новый."
 printf "MCP Endpoint (скрытый ввод): "
 IFS= read -r -s MCP_ENDPOINT
 printf '\n'
 case "$MCP_ENDPOINT" in
-  wss://api.xiaozhi.me/mcp/\?t=*) ;;
+  wss://api.xiaozhi.me/mcp/\?token=*) ;;
   *) echo "Некорректный адрес XiaoZhi. Не запускаю подключение."; unset MCP_ENDPOINT; exit 2 ;;
 esac
 export MCP_ENDPOINT
