@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "policy": "One topic per calendar day; two independent openings, two cross-replies, one explicitly non-independent moderator synthesis. No promotion of AI claims to verified facts. Preapproved 12-topic bounded agenda.",
+  "topics": [
+    {
+      "id": "identity-payment",
+      "question": "Which verifiable presentation mechanisms can cryptographically bind a user's age/identity attribute to a payment transaction, and what mandatory-deployment evidence is missing?",
+      "focus": [
+        "transaction_data",
+        "authorization",
+        "consent",
+        "eudi",
+        "payment"
+      ],
+      "sources": [
+        "https://openid.net/specs/openid-4-verifiable-presentations-1_0.html",
+        "https://digital-strategy.ec.europa.eu/en/policies/eudi-regulation"
+      ]
+    },
+    {
+      "id": "sanctions-block-reject",
+      "question": "What precise rule distinguishes a blocked financial transaction from a rejected transaction, what is its jurisdictional scope, and which lawful alternatives exist?",
+      "focus": [
+        "blocked",
+        "rejected",
+        "interest",
+        "funds",
+        "report"
+      ],
+      "sources": [
+        "https://ofac.treasury.gov/faqs/32",
+        "https://ofac.treasury.gov/faqs/36"
+      ]
+    },
+    {
+      "id": "age-verification",
+      "question": "Which EU age-verification mechanisms operate at regulated online checkout, and what documentation separates pilots from deployed mandatory point-of-sale systems?",
+      "focus": [
+        "age",
+        "verification",
+        "wallet",
+        "privacy",
+        "pilot"
+      ],
+      "sources": [
+        "https://digital-strategy.ec.europa.eu/en/policies/age-verification",
+        "https://digital-strategy.ec.europa.eu/en/policies/eudi-regulation"
+      ]
+    },
+    {
+      "id": "product-vs-person",
+      "question": "How do GS1 identifiers for products differ from credentials for persons, and where would a complete retail authorization architecture need additional policy controls?",
+      "focus": [
+        "gtin",
+        "product",
+        "credential",
+        "identity",
+        "digital"
+      ],
+      "sources": [
+        "https://ref.gs1.org/standards/genspecs/",
+        "https://digital-strategy.ec.europa.eu/en/policies/eudi-regulation"
+      ]
+    },
+    {
+      "id": "transaction-consent",
+      "question": "Does technical binding of a credential to transaction data imply compulsory use of a wallet, or is user consent and choice specified? Identify limits and implementation gaps.",
+      "focus": [
+        "consent",
+        "transaction_data",
+        "user",
+        "authorization",
+        "request"
+      ],
+      "sources": [
+        "https://openid.net/specs/openid-4-verifiable-presentations-1_0.html",
+        "https://digital-strategy.ec.europa.eu/en/policies/eudi-regulation"
+      ]
+    },
+    {
+      "id": "ofac-audit",
+      "question": "What do OFAC's requirements for blocked funds, reports, and interest-bearing accounts establish, and what do they NOT establish about universal financial exclusion?",
+      "focus": [
+        "interest",
+        "blocked",
+        "funds",
+        "account",
+        "rate"
+      ],
+      "sources": [
+        "https://ofac.treasury.gov/faqs/32",
+        "https://ofac.treasury.gov/faqs/33"
+      ]
+    },
+    {
+      "id": "digital-identity-rights",
+      "question": "Which EUDI Wallet provisions address voluntariness and discrimination, and what primary legal evidence would be required to claim mandatory universal identity checks?",
+      "focus": [
+        "voluntary",
+        "discrimination",
+        "wallet",
+        "access",
+        "right"
+      ],
+      "sources": [
+        "https://digital-strategy.ec.europa.eu/en/policies/eudi-regulation",
+        "https://digital-strategy.ec.europa.eu/en/faqs/qa-digital-identity"
+      ]
+    },
+    {
+      "id": "openid-status",
+      "question": "In a credential presentation, where are cryptographic validity, revocation status, relying-party policy and transaction authorization separate? Which parts are explicitly specified?",
+      "focus": [
+        "status",
+        "revocation",
+        "verify",
+        "validation",
+        "credential"
+      ],
+      "sources": [
+        "https://openid.net/specs/openid-4-verifiable-presentations-1_0.html",
+        "https://digital-strategy.ec.europa.eu/en/policies/eudi-regulation"
+      ]
+    },
+    {
+      "id": "historical-numbers",
+      "question": "What source-backed historical interpretation explains 666 and the textual variant 616 in Revelation 13, and what evidence would falsify modern numerology?",
+      "focus": [
+        "666",
+        "616",
+        "number",
+        "revelation",
+        "nero"
+      ],
+      "sources": [
+        "https://www.biblegateway.com/passage/?search=Revelation+13%3A11-18&version=ESV",
+        "https://www.biblegateway.com/passage/?search=1+John+2%3A18&version=ESV"
+      ]
+    },
+    {
+      "id": "ai-voice-and-symbol",
+      "question": "What distinction exists between modern AI speech/image capabilities and the religious-symbolic claim of a 'speaking image'? Avoid treating technical resemblance as proof.",
+      "focus": [
+        "image",
+        "speech",
+        "interpretation",
+        "voice",
+        "evidence"
+      ],
+      "sources": [
+        "https://www.biblegateway.com/passage/?search=Revelation+13%3A11-18&version=ESV",
+        "https://www.biblegateway.com/passage/?search=1+John+2%3A18&version=ESV"
+      ]
+    },
+    {
+      "id": "offline-alternatives",
+      "question": "Which documented off-line or cash alternatives limit claims of universal economic lockout, and how should a rigorous test establish genuine availability vs mere theoretical possibility?",
+      "focus": [
+        "offline",
+        "cash",
+        "digital",
+        "payment",
+        "alternative"
+      ],
+      "sources": [
+        "https://digital-strategy.ec.europa.eu/en/policies/eudi-regulation",
+        "https://ofac.treasury.gov/faqs/36"
+      ]
+    },
+    {
+      "id": "system-boundary",
+      "question": "Can a documented end-to-end mechanism connect credential issuance, verifier, policy rule and payment denial in a single EU example? Identify every missing link, not an imagined universal system.",
+      "focus": [
+        "credential",
+        "verifier",
+        "authorization",
+        "policy",
+        "payment"
+      ],
+      "sources": [
+        "https://openid.net/specs/openid-4-verifiable-presentations-1_0.html",
+        "https://digital-strategy.ec.europa.eu/en/policies/eudi-regulation"
+      ]
+    }
+  ]
+}
