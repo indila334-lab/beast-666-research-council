@@ -1,0 +1,79 @@
+name: Daily independent AI research debate
+
+on:
+  schedule:
+    - cron: '17 7 * * *'  # 07:17 UTC every day (10:17 Moscow time)
+  workflow_dispatch:
+  push:
+    paths:
+      - 'research/council/START_DAILY_CYCLE.md'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-research-debate
+  cancel-in-progress: false
+
+jobs:
+  two-real-models:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout public research lab
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Validate before model inference
+        run: |
+          python3 scripts/validate.py
+          python3 -m unittest discover -s tests -v
+          python3 scripts/daily_council.py --plan-only
+      - name: Install local CPU inference engine
+        run: |
+          python3 -m pip install --upgrade pip
+          python3 -m pip install --prefer-binary --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu 'llama-cpp-python==0.3.17' 'huggingface_hub==0.36.0'
+      - name: Five real model turns: 2 blind, 2 responses, 1 synthesis
+        env:
+          HF_HUB_DISABLE_TELEMETRY: '1'
+          HF_HUB_ETAG_TIMEOUT: '30'
+        run: |
+          python3 scripts/daily_council.py --date "$(date -u +%F)"
+      - name: Upload source snapshots and model transcripts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: daily-research-${{ github.run_id }}
+          path: reports/daily/
+          if-no-files-found: warn
+          retention-days: 30
+      - name: Publish completed debate to main (not claims.json)
+        if: success() && github.ref == 'refs/heads/main'
+        run: |
+          if [ ! -d reports/daily ]; then
+            echo "NO_DAILY_REPORTS_TO_PUBLISH=1"
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add reports/daily/
+          if git diff --cached --quiet; then
+            echo "NO_NEW_DEBATE_TO_PUBLISH=1"
+            exit 0
+          fi
+          git commit -m "Council daily: record independent model debate and source snapshots"
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git rebase origin/main
+            if git push origin HEAD:main; then
+              echo "DAILY_RESEARCH_PUBLISHED=yes"
+              exit 0
+            fi
+            sleep 2
+          done
+          echo "DAILY_RESEARCH_PUBLISHED=no"
+          exit 1
