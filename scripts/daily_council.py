@@ -319,6 +319,10 @@ def main():
             "**not** secretly running in this automated local-model cycle. "
             "New questions and allegations require external verification.\n")
     (reportdir / "INDEX.md").write_text(page, encoding="utf-8")
+    # Durable public memory is generated from completed records, not invented.
+    from build_council_memory import save_memory
+    memory = save_memory(ROOT)
+    print(f"COUNCIL_MEMORY_ROUNDS={memory['rounds_retained']}", flush=True)
     print("DAILY_COUNCIL_COMPLETE=5", flush=True)
 
 if __name__ == "__main__":
