@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "type": "durable_public_council_index",
+  "scope": "Completed local-agent debate records only; no personal XiaoZhi chat history, no automatic Grok or ChatGPT PR import",
+  "evidence_status": "UNVERIFIED AI-generated interpretations; read original records and primary sources before relying on claims",
+  "updated_from_day_utc": "2026-12-14",
+  "rounds_retained": 1,
+  "rounds_newest_first": [
+    {
+      "date": "2026-12-14",
+      "topic_id": "identity-payment",
+      "question": "Which verifiable presentation mechanisms can cryptographically bind a user's age/identity attribute to a payment transaction, and what mandatory-deployment evidence is missing?",
+      "model_generated_synthesis_unverified": "**Strongest Grounded Hypothesis:**\nThe strongest grounded hypothesis is that a verifiable presentation mechanism can be used to cryptographically bind a user's age/identity attribute to a payment transaction. This hypothesis is grounded in the existing OpenID 4.0 specification and the European Digital Identity (EUDI) Regulation.\n\n**Potential Falsification:**\nThe European Digital Identity (EUDI) Regulation, which aims to revolutionize digital identity in the EU, does not explicitly mention the use of Verifiable Presentations for binding age/identity attributes to payment transactions.\n\n**Next Check:**\nReview the EUDI Regulation for explicit mention of using Verifiable Presentations for binding age/identity attributes to payment transactions.\n\n**Conclusion:**\nThe hypothesis that Verifiable Presentations can be used to cryptographically bind a user's age/identity attribute to a payment transaction is supported by the OpenID 4.0 specification and the EUDI Regulation. However, the explicit mention of this mechanism in the EUDI Regulation is missing, which suggests that further investigation is needed to determine if it is mandatory-deployment evidence.",
+      "next_source_check_proposed_unverified": "Review the EUDI Regulation for explicit mention of using Verifiable Presentations for binding age/identity attributes to payment transactions.",
+      "models": [
+        "Qwen2.5-1.5B",
+        "SmolLM2-1.7B"
+      ],
+      "source": "https://github.com/indila334-lab/beast-666-research-council/tree/main/reports/daily/2026-12-14",
+      "last_run_id": "49320011373"
+    }
+  ],
+  "future_work": "Read the last unresolved check and new agent contributions; preserve dissent and annotate verified sources separately"
+}
