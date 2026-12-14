@@ -127,7 +127,17 @@ def get_council_memory() -> dict:
                     "next_source_check_proposed_unverified") or "")[:400],
                 "source": str(entry.get("source", ""))[:220],
             })
+        # Cross-agent summary is curated separately; it never replaces source reports.
+        try:
+            curated_md = _fetch(f"{RAW}/research/council/COUNCIL_MEMORY.md").decode(
+                "utf-8", "replace")
+            marker = "## Ключевая открытая дискуссия"
+            curated = curated_md.split(marker, 1)[-1] if marker in curated_md else curated_md
+            curated_context = _text_from_markdown(curated, 1250)
+        except (OSError, ValueError, TimeoutError):
+            curated_context = "Сводка межмодельных дискуссий пока недоступна."
         return {
+            "cross_agent_research_context_unverified": curated_context,
             "status": "ok",
             "memory_source": "public_git_repo",
             "snapshot_latest_day": index.get("updated_from_day_utc"),
