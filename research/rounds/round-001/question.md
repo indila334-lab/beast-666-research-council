@@ -7,3 +7,5 @@ Explain the technical mechanism from status verification to financial decision. 
 Do not accuse any living person of being a supernatural figure. Do not invent access to websites or cite sources you have not opened. These source references are leads, not pre-verified evidence:
 - https://ofac.treasury.gov/faqs/9
 - https://www.biblegateway.com/passage/?search=Revelation+13%3A11-18&version=ESV
+
+This is a blind round: each model must answer without reading the other model's report. Initial outputs are provisional, not validated factual claims.
