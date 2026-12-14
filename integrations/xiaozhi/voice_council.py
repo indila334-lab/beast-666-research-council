@@ -99,6 +99,49 @@ def get_research_agenda() -> dict:
                 "error_type": type(exc).__name__}
 
 
+def get_council_memory() -> dict:
+    """Get durable research continuity across XiaoZhi voice sessions.
+
+    Read-only memory contains attributed archived AI debates. It does NOT
+    record personal voice messages, and cannot remember an argument that
+    was never saved to the public GitHub repository.
+    """
+    try:
+        index = json.loads(_fetch(f"{RAW}/research/council/memory.json"))
+        if index.get("schema_version") != 1 or index.get("type") != "durable_public_council_index":
+            raise ValueError("unexpected memory version")
+        rounds = index.get("rounds_newest_first")
+        if not isinstance(rounds, list) or len(rounds) > 24:
+            raise ValueError("invalid memory entries")
+        recent = []
+        for entry in rounds[:3]:
+            if not isinstance(entry, dict):
+                raise ValueError("invalid memory row")
+            recent.append({
+                "date": str(entry.get("date", ""))[:10],
+                "topic": str(entry.get("topic_id", ""))[:48],
+                "question": str(entry.get("question", ""))[:400],
+                "previous_unverified_argument": str(
+                    entry.get("model_generated_synthesis_unverified", ""))[:750],
+                "unresolved_check": str(entry.get(
+                    "next_source_check_proposed_unverified") or "")[:400],
+                "source": str(entry.get("source", ""))[:220],
+            })
+        return {
+            "status": "ok",
+            "memory_source": "public_git_repo",
+            "snapshot_latest_day": index.get("updated_from_day_utc"),
+            "total_archived_rounds_in_index": index.get("rounds_retained"),
+            "recent_debates": recent,
+            "note": "Сохранённые в GitHub аргументы локальных ИИ, не доказанные факты. "
+                    "Голосовые ответы кубика в эту память автоматически не записываются.",
+        }
+    except (OSError, ValueError, TimeoutError, json.JSONDecodeError, TypeError) as exc:
+        return {"status": "unavailable",
+                "message": "Сейчас нельзя прочитать долгосрочную исследовательскую память GitHub.",
+                "error_type": type(exc).__name__}
+
+
 if __name__ == "__main__":
     # Imported only when running the real MCP service. Unit tests require no MCP package.
     from mcp.server.fastmcp import FastMCP
@@ -106,4 +149,5 @@ if __name__ == "__main__":
     service = FastMCP("ResearchCouncilVoiceReadOnly")
     service.tool()(get_latest_council_debate)
     service.tool()(get_research_agenda)
+    service.tool()(get_council_memory)
     service.run(transport="stdio")
