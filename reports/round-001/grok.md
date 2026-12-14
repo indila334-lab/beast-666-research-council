@@ -28,7 +28,18 @@ Can an established sanctions-based denial of a payment or property transfer coun
 
 This is a **jurisdictional, list-based, compliance-driven freeze** administered primarily through U.S. persons and the U.S. financial system (with secondary-sanctions reach). It is not a universal, real-time global permission system that gates every purchase or sale.
 
-**Independent editor's source audit, 2026-12-14:** [FAQ 9](https://ofac.treasury.gov/faqs/9) confirms freeze vs seizure, title, 50 Percent Rule, reporting within 10 business days and its dates. The claim about a segregated interest-bearing account and the distinction between block/reject require an additional source: [OFAC FAQ 5](https://ofac.treasury.gov/faqs/5). This audit does *not* authenticate the Grok session.
+### Verified OFAC source addendum (editor, 2026-12-14)
+
+The **original Grok report above is preserved**; this addendum corrects an error in the editor's initial citation, **not an error made by Grok**. On 14 December 2026 the following public OFAC pages were independently opened and checked:
+
+| Verified primary source | What it establishes | Date shown on source |
+| --- | --- | --- |
+| [OFAC FAQ 9](https://ofac.treasury.gov/faqs/9) | Blocking freezes rather than seizes assets; property title remains with the blocked person; reports of blocked property are due within 10 business days. | Updated 2024-08-21 |
+| [OFAC FAQ 32](https://ofac.treasury.gov/faqs/32) | Blocked funds held in a segregated **interest-bearing** account at a U.S. financial institution; authorized debits only; reports through ORS within 10 business days; separate and omnibus accounts both allowed with an audit trail. | Updated 2026-10-26 |
+| [OFAC FAQ 33](https://ofac.treasury.gov/faqs/33) | Blocked funds earn interest at a **commercially reasonable rate**, comparable to deposits or instruments of similar size and maturity. | Updated 2026-10-26 |
+| [OFAC FAQ 36](https://ofac.treasury.gov/faqs/36) | A transaction prohibited without blockable property interest is **rejected** and returned to the originator; certain transactions with blocked-person interests must be **blocked**. Blocking and rejection are both reportable via ORS within 10 business days. | Updated 2026-10-26 |
+
+**Correction to previous editor note:** [OFAC FAQ 5](https://ofac.treasury.gov/faqs/5) concerns **assessing the validity of matches to names on sanctions lists**, not the primary authority for interest-bearing segregated accounts or blocking-vs-rejection. My previous reference to FAQ 5 for those mechanics was wrong. The appropriate primary references are FAQ **32, 33 and 36**. This audit supports specific factual claims but does **not** authenticate Grok's tool session, the historical/theological interpretation, or all claims in the report.
 
 ## 2. Text of Revelation 13:16–18 (TEXT / INTERPRETATION)
 
