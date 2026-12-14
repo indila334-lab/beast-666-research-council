@@ -46,7 +46,7 @@ init = dispatch({"jsonrpc": "2.0", "id": 1, "method": "initialize",
                  "params": {"protocolVersion": "2025-03-26"}})
 lst = dispatch({"jsonrpc": "2.0", "id": 2, "method": "tools/list", "params": {}})
 assert init["result"]["capabilities"]["tools"] is not None
-assert len(lst["result"]["tools"]) == 2
+assert len(lst["result"]["tools"]) == 3
 print("XIAOZHI_LOCAL_DISCOVERY_TEST=PASS")
 PY
 
