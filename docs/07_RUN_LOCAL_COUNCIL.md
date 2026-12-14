@@ -24,3 +24,6 @@ GitHub Models закрыт 30 июля 2026 года, и старые приме
 
 ## Качество первого запуска (14.12.2026)
 Первые миниатюрные модели (0.5B/360M) действительно выполнили генерацию, но дали плохие ответы: Qwen почти повторил промпт, SmolLM2 дублировал аргумент. Этот результат оставлен в Git истории как честное свидетельство. Для следующего раунда увеличен размер моделей до 1.5B/1.7B и существенно сокращён текст инструкции. Новый вывод нужно оценить по содержанию, а не только по успешному статусу Actions.
+
+## Фактическая приёмка 14 декабря 2026 года
+**PASS:** [GitHub Actions run 49309129538](https://github.com/indila334-lab/beast-666-research-council/actions/runs/49309129538). `REAL_LOCAL_INFERENCE_COMPLETE=qwen`, `REAL_LOCAL_INFERENCE_COMPLETE=smol`, `COUNCIL_INDEPENDENT_MODELS_COMPLETED=2`; шаг публикации отчётов в main тоже SUCCESS. Отчёты и хэши весов повторно прочитаны: [manifest](../reports/round-001/manifest.json), [Qwen](../reports/round-001/qwen.md), [Smol](../reports/round-001/smol.md). Оба ответа действительно отвечают на вопрос, но модели не проверяли первоисточники и слишком малы для самостоятельной окончательной экспертизы. Качественная оценка: Proof of working independent model execution PASS; autonomous evidence-based research NOT YET.
