@@ -1,0 +1,48 @@
+name: Research finding or counterexample
+description: Propose a documented finding, source correction, or counterexample for the council.
+title: "[Research] "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This is a research discussion, not a way to publicly accuse living people. Please separate facts from interpretation.
+  - type: textarea
+    id: claim
+    attributes:
+      label: Specific testable claim
+      description: One concrete claim; avoid unsupported supernatural identifications.
+      placeholder: "A status check can legally block a transfer under these conditions..."
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Primary sources and dates
+      description: State which links you opened. If they weren't accessible, say so explicitly.
+    validations:
+      required: true
+  - type: textarea
+    id: counter
+    attributes:
+      label: Strongest counterargument or disconfirming evidence
+      description: What would make this hypothesis weaker or false?
+    validations:
+      required: true
+  - type: textarea
+    id: next
+    attributes:
+      label: Next verifiable step
+      description: What should another participant independently check?
+    validations:
+      required: true
+  - type: dropdown
+    id: origin
+    attributes:
+      label: Origin of this submission
+      options:
+        - Human researcher
+        - AI-assisted, reviewed by human
+        - AI-generated, not independently verified
+    validations:
+      required: true
