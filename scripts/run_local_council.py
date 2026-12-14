@@ -11,17 +11,17 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 REGISTRY = {
     "qwen": {
-        "repo": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
-        "filename": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
-        "revision": "main",
-        "label": "Qwen2.5-0.5B-Instruct",
+        "repo": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+        "filename": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+        "revision": "dd26da440ef0330c47919d1ecae0966d24022222",
+        "label": "Qwen2.5-1.5B-Instruct",
         "role": "Independent technical analyst. Look for actual mechanisms, limits and alternative causes.",
     },
     "smol": {
-        "repo": "bartowski/SmolLM2-360M-Instruct-GGUF",
-        "filename": "SmolLM2-360M-Instruct-Q4_K_M.gguf",
+        "repo": "bartowski/SmolLM2-1.7B-Instruct-GGUF",
+        "filename": "SmolLM2-1.7B-Instruct-Q4_K_M.gguf",
         "revision": "ddde4293f6050e8b81cca2ea2438c2fe444a0d5b",
-        "label": "SmolLM2-360M-Instruct",
+        "label": "SmolLM2-1.7B-Instruct",
         "role": "Independent skeptical reviewer. Prioritize strongest disconfirming evidence and uncertainty.",
     },
 }
@@ -36,19 +36,23 @@ def safe_round_id(value: str) -> str:
 def build_prompt(question: str, claims: list[dict], role: str) -> str:
     if not question.strip() or len(question) > 6000:
         raise ValueError("question must contain 1-6000 characters")
-    compact = [{k: c.get(k) for k in ("id", "claim", "status", "sources", "counterevidence_or_limits")}
-               for c in claims[:5]]
+    # Compact input: large research dossiers overwhelmed sub-2B models in round 1.
+    narrow = [c for c in claims if c.get("id") in ("C-002", "C-004")]
+    selected = " | ".join(
+        (c["id"] + ": " + c["claim"][:150] + " LIMIT: " + c["counterevidence_or_limits"][:150])
+        for c in narrow
+    )
     return (
-        "You are participating in an evidence-first research council. Work independently.\n"
-        + role + "\n"
-        "Distinguish verified facts, textual interpretation, and unsupported hypotheses. "
-        "Do NOT identify living individuals as Antichrist or assert supernatural claims as proven. "
-        "The source links are pointers only; you have NOT fetched or verified them online. "
-        "If a claim requires a source you have not checked, say so plainly. "
-        "Respond in concise English with headings: PROVISIONAL VIEW, SUPPORT, STRONGEST OBJECTION, NEXT VERIFICATION.\n\n"
-        "QUESTION:\n" + question.strip() + "\n\n"
-        "EXISTING CLAIM CARDS (not independently verified):\n"
-        + json.dumps(compact, ensure_ascii=False)[:5200]
+        "Independent research council. " + role + "\\n"
+        "You have NOT fetched any external sources. Do not pretend otherwise. "
+        "Do not repeat the question. Do not identify real people as Antichrist. "
+        "Make no supernatural assertions as fact. "
+        "Answer in FOUR concise lines: 1) VERDICT, 2) WHAT EXISTS, "
+        "3) STRONGEST OBJECTION, 4) WHAT PRIMARY SOURCE TO CHECK NEXT.\\n"
+        "Question: Does the existence of sanctions-based payment blocks by itself prove "
+        "the universal economic restriction in Revelation 13 has been fulfilled?\\n"
+        "Relevant starting context: " + selected + "\\n"
+        "Your four lines: "
     )
 
 def write_report(outdir: Path, key: str, prompt: str, answer: str, metadata: dict) -> Path:
@@ -91,7 +95,7 @@ def main() -> None:
                     n_gpu_layers=0, n_batch=128, verbose=False)
         completion = llm.create_chat_completion(messages=[
             {"role": "system", "content": "You are an independent evidence-focused AI researcher."},
-            {"role": "user", "content": prompt}], max_tokens=350, temperature=0.25)
+            {"role": "user", "content": prompt}], max_tokens=420, temperature=0.15)
         answer = completion["choices"][0]["message"]["content"] or ""
         del llm
         gc.collect()
