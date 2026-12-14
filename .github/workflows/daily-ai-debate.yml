@@ -37,7 +37,7 @@ jobs:
         run: |
           python3 -m pip install --upgrade pip
           python3 -m pip install --prefer-binary --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu 'llama-cpp-python==0.3.17' 'huggingface_hub==0.36.0'
-      - name: Five real model turns: 2 blind, 2 responses, 1 synthesis
+      - name: 'Five real model turns: 2 blind, 2 responses, 1 synthesis'
         env:
           HF_HUB_DISABLE_TELEMETRY: '1'
           HF_HUB_ETAG_TIMEOUT: '30'
