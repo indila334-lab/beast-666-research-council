@@ -1,0 +1,45 @@
+name: Shared council chat bridge
+on:
+  schedule:
+    - cron: '5,35 * * * *'
+    - cron: '25 8 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/council-chat.yml'
+      - 'scripts/chat_bridge.py'
+permissions:
+  contents: read
+  issues: write
+concurrency:
+  group: council-chat-bridge
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m py_compile scripts/chat_bridge.py
+      - run: python3 scripts/chat_bridge.py sync
+  local-answer:
+    needs: sync
+    if: github.event.schedule == '25 8 * * *' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ github.token }}
+      HF_HUB_DISABLE_TELEMETRY: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - id: plan
+        run: python3 scripts/chat_bridge.py plan >> "$GITHUB_OUTPUT"
+      - if: steps.plan.outputs.pending == 'yes'
+        run: python3 -m pip install --prefer-binary --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu 'llama-cpp-python==0.3.17' 'huggingface_hub==0.36.0'
+      - if: steps.plan.outputs.pending == 'yes'
+        run: python3 scripts/chat_bridge.py answer
