@@ -1,0 +1,9 @@
+ROUND 001. Explore a deliberately narrow question.
+
+Can an established sanctions-based denial of a payment or property transfer count as evidence that the universal economic access restriction described in Revelation 13 has been fulfilled?
+
+Explain the technical mechanism from status verification to financial decision. Separate the real documented mechanism from the theological interpretation. Specify what remains unproven, especially global scope, coerced worship, lack of alternatives, and an identifiable system connecting all these components. Give your strongest counterargument and the next primary source worth verifying.
+
+Do not accuse any living person of being a supernatural figure. Do not invent access to websites or cite sources you have not opened. These source references are leads, not pre-verified evidence:
+- https://ofac.treasury.gov/faqs/9
+- https://www.biblegateway.com/passage/?search=Revelation+13%3A11-18&version=ESV
