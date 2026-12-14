@@ -9,13 +9,18 @@ from __future__ import annotations
 import json
 import sys
 
-from voice_council import get_latest_council_debate, get_research_agenda
+from voice_council import get_latest_council_debate, get_research_agenda, get_council_memory
 
 
 TOOLS = [
     {
         "name": "get_latest_council_debate",
         "description": "Получить реальный последний отчёт исследовательского совета из публичного GitHub. Прочитай его перед обсуждением и называй выводы непроверенными.",
+        "inputSchema": {"type": "object", "properties": {}, "additionalProperties": False},
+    },
+    {
+        "name": "get_council_memory",
+        "description": "Получить постоянную исследовательскую память GitHub: прежние споры, незакрытые вопросы, последние выводы. Используй при новой голосовой сессии, чтобы продолжить обсуждение.",
         "inputSchema": {"type": "object", "properties": {}, "additionalProperties": False},
     },
     {
@@ -27,6 +32,7 @@ TOOLS = [
 FUNCS = {
     "get_latest_council_debate": get_latest_council_debate,
     "get_research_agenda": get_research_agenda,
+    "get_council_memory": get_council_memory,
 }
 
 
