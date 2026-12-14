@@ -20,7 +20,7 @@ REGISTRY = {
     "smol": {
         "repo": "bartowski/SmolLM2-1.7B-Instruct-GGUF",
         "filename": "SmolLM2-1.7B-Instruct-Q4_K_M.gguf",
-        "revision": "ddde4293f6050e8b81cca2ea2438c2fe444a0d5b",
+        "revision": "main",
         "label": "SmolLM2-1.7B-Instruct",
         "role": "Independent skeptical reviewer. Prioritize strongest disconfirming evidence and uncertainty.",
     },
