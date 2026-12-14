@@ -42,6 +42,11 @@ class TermuxReadOnlyMCPTests(unittest.TestCase):
                          "params": {"name": "get_research_agenda", "arguments": {"secret": "x"}}})
         self.assertEqual(r2["error"]["code"], -32602)
 
+    def test_endpoint_pattern_accepts_current_token_name_only(self):
+        script = (SOURCE / "start-termux.sh").read_text(encoding="utf-8")
+        self.assertIn("wss://api.xiaozhi.me/mcp/\\?token=*)", script)
+        self.assertNotIn("wss://api.xiaozhi.me/mcp/\\?t=*)", script)
+
     def test_shell_script_private_input(self):
         script = (SOURCE / "start-termux.sh").read_text(encoding="utf-8")
         self.assertIn("read -r -s MCP_ENDPOINT", script)
