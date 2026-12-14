@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+credentials.json
+__pycache__/
+.pytest_cache/
+*.pyc
+private/
+outputs/raw/
