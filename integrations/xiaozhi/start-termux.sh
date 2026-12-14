@@ -4,10 +4,10 @@
 set -euo pipefail
 
 LAB="indila334-lab/beast-666-research-council"
-ROOT="\${HOME}/.xiaozhi-public-council"
-BRIDGE="\${ROOT}/official-bridge"
+ROOT="${HOME}/.xiaozhi-public-council"
+BRIDGE="${ROOT}/official-bridge"
 PIN="c537f71d61fd73b47d6c8955b5df6d3721acf4e4"
-RAW="https://raw.githubusercontent.com/\${LAB}/main/integrations/xiaozhi"
+RAW="https://raw.githubusercontent.com/${LAB}/main/integrations/xiaozhi"
 
 if ! command -v pkg >/dev/null 2>&1; then
   echo "This script is for Android Termux, not the ESP32 and not GitHub Actions."
