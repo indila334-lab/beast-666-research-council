@@ -1,0 +1,59 @@
+name: Two real local AI models (no API keys)
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'research/rounds/round-001/question.md'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: local-ai-council
+  cancel-in-progress: false
+
+jobs:
+  independent-council:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Static tests before downloading models
+        run: |
+          python3 scripts/validate.py
+          python3 -m unittest discover -s tests -v
+      - name: Install inference runtime
+        run: |
+          python3 -m pip install --upgrade pip
+          python3 -m pip install --prefer-binary --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu 'llama-cpp-python==0.3.17' 'huggingface_hub==0.36.0'
+      - name: Independent CPU inference from Qwen and SmolLM2
+        env:
+          HF_HUB_DISABLE_TELEMETRY: '1'
+          HF_HUB_ETAG_TIMEOUT: '30'
+        run: python3 scripts/run_local_council.py --round round-001
+      - name: Upload reports as evidence of actual execution
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: local-ai-council-reports-${{ github.run_id }}
+          path: reports/round-001/
+          if-no-files-found: warn
+          retention-days: 30
+      - name: Record verified inference outputs on main
+        if: success() && github.ref == 'refs/heads/main'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add reports/round-001/qwen.md reports/round-001/smol.md reports/round-001/manifest.json
+          if git diff --cached --quiet; then
+            echo 'NO_NEW_REPORTS'
+          else
+            git commit -m 'AI council: add unverified independent local model reports'
+            git push origin HEAD:main
+          fi
