@@ -55,5 +55,17 @@ jobs:
             echo 'NO_NEW_REPORTS'
           else
             git commit -m 'AI council: add unverified independent local model reports'
-            git push origin HEAD:main
+            # The branch may have advanced while models downloaded/ran.
+            for attempt in 1 2 3; do
+              git fetch origin main
+              git rebase origin/main
+              if git push origin HEAD:main; then
+                echo REPORTS_PUBLISHED_IN_GITHUB=yes
+                exit 0
+              fi
+              echo "PUSH_RACE_RETRY=$attempt"
+              sleep 2
+            done
+            echo "REPORTS_PUBLISHED_IN_GITHUB=no"
+            exit 1
           fi
