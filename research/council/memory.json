@@ -3,9 +3,22 @@
   "type": "durable_public_council_index",
   "scope": "Completed local-agent debate records only; no personal XiaoZhi chat history, no automatic Grok or ChatGPT PR import",
   "evidence_status": "UNVERIFIED AI-generated interpretations; read original records and primary sources before relying on claims",
-  "updated_from_day_utc": "2026-12-14",
-  "rounds_retained": 1,
+  "updated_from_day_utc": "2026-12-16",
+  "rounds_retained": 2,
   "rounds_newest_first": [
+    {
+      "date": "2026-12-16",
+      "topic_id": "sanctions-block-reject",
+      "question": "What precise rule distinguishes a blocked financial transaction from a rejected transaction, what is its jurisdictional scope, and which lawful alternatives exist?",
+      "model_generated_synthesis_unverified": "**CLAIM:** A financial institution blocks an account or funds transfer by placing the funds into a segregated, interest-bearing account on a U.S. financial institution's books, from which only OFAC-authorized debits may be made.\n\n**EVIDENCE:** The official website of the United States government provides detailed information on how a financial institution blocks an account or funds transfer.\n\n**Unknowns:** The jurisdictional scope of the rule is not specified. The precise rule for distinguishing a blocked financial transaction from a rejected transaction is not provided. The exact mechanism for binding a user's age/identity attribute to a payment transaction is not described.\n\n**GAP:** The specific mechanism for binding a user's age/identity attribute to a payment transaction is not described.\n\n**NEXT TEST:** A precise falsification check would involve identifying a specific mechanism or rule that binds a user's age/identity attribute to a payment transaction.",
+      "next_source_check_proposed_unverified": "A precise falsification check would involve identifying a specific mechanism or rule that binds a user's age/identity attribute to a payment transaction.",
+      "models": [
+        "Qwen2.5-1.5B",
+        "SmolLM2-1.7B"
+      ],
+      "source": "https://github.com/indila334-lab/beast-666-research-council/tree/main/reports/daily/2026-12-16",
+      "last_run_id": "49705690149"
+    },
     {
       "date": "2026-12-14",
       "topic_id": "identity-payment",

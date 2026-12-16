@@ -1,0 +1,22 @@
+[
+  {
+    "url": "https://ofac.treasury.gov/faqs/32",
+    "retrieved_at_utc": "2026-12-16T02:59:32.670049+00:00",
+    "status": "retrieved_unreviewed",
+    "sha256": "64789ab6178af85405bce6fffb9be7951f3ca7aafabd459dbb71494eea9e6900",
+    "excerpt": "An official website of the United States government\nFederal government websites often end in .gov or .mil. Before sharing sensitive information, make sure you’re on a federal government site.\n32. How does a financial institution block an account or a funds transfer?\nOnce it is determined that funds need to be blocked, the funds must be placed into a segregated, interest-bearing account on a U.S. financial institution's books, from which only OFAC-authorized debits may be made. The holder of the blocked funds must then report the funds as blocked property to OFAC through the OFAC Reporting System (ORS) within 10 business days, pursuant to 31 CFR § 501.603. To register for access, or to log in to ORS, please see the OFAC Reporting System page on OFAC's website.\nWhen blocking funds, some institutions open separate accounts for each blocked transaction, while others opt for blocked omnibus accounts. Either method is consistent with regulatory requirements, provided there is a clear audit trail, including so the institution can later unblock specific funds with the appropriate interest, if authorized to do so. Please note, pursuant to 31 CFR § 501.603(d)(1), institutions maintaining blocked funds in omnibus accounts must include in their Annual Report of Blocked Property a disaggregated list showing each blocked asset contained within the omnibus account. For more information on annual reporting of blocked property, see FAQ 50.\nPlease see OFAC's answers to FAQs on Filing Reports with OFAC for more information. For information on blocking digital currency, see FAQ 646. For information on blocking within the insurance industry, see FAQ 62. If, after reviewing this guidance, you have questions about blocking funds in other contexts, please contact the OFAC Compliance Hotline.",
+    "error": null,
+    "final_url": "https://ofac.treasury.gov/faqs/32",
+    "http_date": "Wed, 16 Dec 2026 02:59:33 GMT"
+  },
+  {
+    "url": "https://ofac.treasury.gov/faqs/36",
+    "retrieved_at_utc": "2026-12-16T02:59:32.670049+00:00",
+    "status": "retrieved_unreviewed",
+    "sha256": "5ced791f6ccadc9da194c6933a3a842fadeb2f0a8b385054586b048bd1a1aa8f",
+    "excerpt": "In the case of certain sanctions programs, a transaction may be prohibited for U.S. persons, but there may be no blockable interest (i.e., no interest of a Specially Designated National (SDN), blocked government, or other blocked person) in the transaction. In this situation, the transaction should be rejected and returned to the originator. Rejected transactions must not be processed forward to the beneficiary.\nThe following examples may help illustrate which transactions should be blocked and which should be rejected under certain OFAC sanctions programs. For information on specific prohibitions, authorizations, or exemptions under a particular OFAC sanctions program, please see the relevant OFAC implementing regulations and the Sanctions Programs and Country Information page on OFAC's website.\nA U.S. bank is reviewing a commercial payment destined for the account of XYZ Import-Export Co. at the Bank of XYZ in Iran. The Bank of XYZ is an Iranian financial institution and wholly-owned by the Government of Iran; accordingly, Bank of XYZ is blocked pursuant to 31 CFR § 560.211 (Iranian Transactions and Sanctions Regulations (ITSR)). The U.S. bank must block the payment.\nA U.S. bank is reviewing a commercial payment destined for the account of ABC Import-Export Co. in Tehran, Iran, at a non-blocked bank in a third country. In this example, ABC Import-Export in Tehran is not a blocked person, so there is no blockable interest in this payment. Processing the payment, however, would mean facilitating trade with Iran, exporting a service to Iran, and engaging in a trade-related transaction with Iran. These activities are prohibited pursuant to 31 CFR §§ 560.204, 560.206, and 560.208 of the ITSR, so the U.S. bank must reject the payment.\nA U.S. bank is reviewing a wire transfer destined for an individual in the Crimea region of Ukraine. The individual is not a blocked person",
+    "error": null,
+    "final_url": "https://ofac.treasury.gov/faqs/36",
+    "http_date": "Wed, 16 Dec 2026 02:59:33 GMT"
+  }
+]
