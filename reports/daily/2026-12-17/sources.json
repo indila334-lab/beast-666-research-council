@@ -1,0 +1,22 @@
+[
+  {
+    "url": "https://digital-strategy.ec.europa.eu/en/policies/age-verification",
+    "retrieved_at_utc": "2026-12-17T14:21:44.043234+00:00",
+    "status": "retrieved_unreviewed",
+    "sha256": "18d85f8f024137323637777f61776c396ab90f42d5e6fe981157eb1ead732e98",
+    "excerpt": "Page not found | Shaping Europe’s digital future\nThe page or document you are looking for may have been moved or the URL may be incorrect.\nNavigate the sitemap to visualise our website’s structure\nShaping Europe’s digital futureThis site is managed by:Directorate-General for Communications Networks, Content and Technology",
+    "error": null,
+    "final_url": "https://digital-strategy.ec.europa.eu/en/page-not-found",
+    "http_date": "Thu, 17 Dec 2026 14:21:44 GMT"
+  },
+  {
+    "url": "https://digital-strategy.ec.europa.eu/en/policies/eudi-regulation",
+    "retrieved_at_utc": "2026-12-17T14:21:44.043234+00:00",
+    "status": "retrieved_unreviewed",
+    "sha256": "95db8632e73b1c5a3511402f85155e404eb3f63608fb6aae3f604970e7cd5daa",
+    "excerpt": "Ease of use: The wallets will offer a user-friendly interface, allowing individuals to easily manage their digital identities and access services. Creating qualified eSignatures for non-professional use will be free, enhancing accessibility.\nSmooth onboarding: Citizens will be able to use national eID schemes to register for the wallets, ensuring a smooth transition to digital identity management.\nImproved access to digital services: The wallets can streamline the process of identity verification, making it easier for citizens to access government services online and boost uptake.\nImprove security and privacy: The wallets can reduce the risk associated with liability for traditional authentication methods.\nReduce cost of authentication: The wallets can lower the costs associated with identity verification processes by simplifying and automating them.\nIncreased online transactions: With easier and more secure verification, people may be more inclined to engage in online transactions.",
+    "error": null,
+    "final_url": "https://digital-strategy.ec.europa.eu/en/policies/eudi-regulation",
+    "http_date": "Thu, 17 Dec 2026 14:21:44 GMT"
+  }
+]
