@@ -3,9 +3,22 @@
   "type": "durable_public_council_index",
   "scope": "Completed local-agent debate records only; no personal XiaoZhi chat history, no automatic Grok or ChatGPT PR import",
   "evidence_status": "UNVERIFIED AI-generated interpretations; read original records and primary sources before relying on claims",
-  "updated_from_day_utc": "2026-12-17",
-  "rounds_retained": 3,
+  "updated_from_day_utc": "2026-12-18",
+  "rounds_retained": 4,
   "rounds_newest_first": [
+    {
+      "date": "2026-12-18",
+      "topic_id": "product-vs-person",
+      "question": "How do GS1 identifiers for products differ from credentials for persons, and where would a complete retail authorization architecture need additional policy controls?",
+      "model_generated_synthesis_unverified": "[NOT VERIFIED] No valid chunk citation.\nAGREED: Evidence both models accept.\nDISPUTED: A specific unresolved disagreement (or say none).\nNOT PROVEN: Exactly what cannot be concluded from these excerpts.\nNEXT QUESTION: A different, source-checkable follow-up that tests this gap.",
+      "next_source_check_proposed_unverified": "A different, source-checkable follow-up that tests this gap.",
+      "models": [
+        "Qwen2.5-1.5B",
+        "SmolLM2-1.7B"
+      ],
+      "source": "https://github.com/indila334-lab/beast-666-research-council/tree/main/reports/daily/2026-12-18",
+      "last_run_id": "50308608170"
+    },
     {
       "date": "2026-12-17",
       "topic_id": "age-verification",

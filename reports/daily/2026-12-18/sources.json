@@ -1,0 +1,102 @@
+[
+  {
+    "url": "https://ref.gs1.org/standards/genspecs/",
+    "retrieved_at_utc": "2026-12-18T13:52:25.463047+00:00",
+    "status": "unavailable",
+    "sha256": null,
+    "excerpt": "",
+    "error": "ValueError: non-text response"
+  },
+  {
+    "url": "https://digital-strategy.ec.europa.eu/en/policies/eudi-regulation",
+    "retrieved_at_utc": "2026-12-18T13:52:25.463047+00:00",
+    "status": "retrieved_unreviewed",
+    "sha256": "d8f3d79c74d23b5374e3299322bb5efdbf5cb50dedfecaaef7ee9c2466c93324",
+    "excerpt": "European Digital Identity (EUDI) Regulation | Shaping Europe’s digital future\nMain benefits of the EU Digital Identity Wallets\nThe European Digital Identity (EUDI) Regulation will revolutionise digital identity in the EU by enabling the creation of a universal, trustworthy, and secure European digital identity wallet.\nThe new Regulation establishing a framework for a European Digital Identity builds on the 2014 Regulation on electronic identification and trust services for electronic transactions in the internal market (eIDAS Regulation).\nUnder the eIDAS regulation, EU Member States could, on a voluntary basis, notify national electronic identification schemes, which other Member States where then obliged to recognise. The recognition of notified electronic identification became mandatory in 2018. Yet, there was no requirement for Member States to develop a national electronic identification. Interoperability was achieved only by implementing a interoperability superstructure connecting the various identity systems, which was prone to technical problems. This has led to discrepancies between countries and prevented the extension to private digital services.\nAligned with existing cybersecurity legislation, the regulation mandates compliance with cybersecurity requirements, bolstering confidence in digital identity solutions. Additionally, it enables the issuance of electronic attestations by public bodies, promoting the pan-European recognition of credentials in electronic form while prioritising data privacy.",
+    "error": null,
+    "final_url": "https://digital-strategy.ec.europa.eu/en/policies/eudi-regulation",
+    "chunks": [
+      "European Digital Identity (EUDI) Regulation | Shaping Europe’s digital future Skip to main content enSelect your languageClose bgбългарски esespañol csčeština dadansk deDeutsch eteesti elελληνικά enEnglish frfrançais gaGaeilge hrhrvatski ititaliano lvlatviešu ltlietuvių humagyar mtMalti nlNederlands plpolski ptportuguês roromână skslovenčina slslovenščina fisuomi svsvenska SearchSearch Shaping Europe’s digital future MenuCloseMenuBackPrevious itemsNext items Home Policies Activities News Library Funding Calendar Consultations AI Office Home … Policies Digital public services and environments eGovernment and digital public services Electronic identification - eID European Digital Identity (EUDI) Regulation European Digital Identity (EUDI) Regulation Page Contents Page Contents From digital identification to digital Wallet Main benefits of the EU Digital Identity Wallets Next steps The European Digital Identity (EUDI) Regulation will revolutionise digital identity in the EU by enabling the creation of a universal, trustworthy, and secure European digital identity wallet. From digital identification to digital Wallet The new Regulation establishing a framework for a European Digital Identity builds on the 2014 Regulation on electronic identification and trust services for electronic transactions in the internal market (eIDAS Regulation). Under the eIDAS regulation, EU Member States could, on a voluntary basis, notify national electronic identification schemes, which other Member States where then obliged to recognise. The recognition of notified electronic identification became mandatory in 2018. Yet, there was no requirement for Member States to develop a national electronic identification. Interoperability was achieved only by implementing a interoperability superstructu",
+      " Yet, there was no requirement for Member States to develop a national electronic identification. Interoperability was achieved only by implementing a interoperability superstructure connecting the various identity systems, which was prone to technical problems. This has led to discrepancies between countries and prevented the extension to private digital services. The new regulation addresses the shortcomings of eIDAS by improving the effectiveness of the current framework for digital Identity and extending its benefits to the private sector. Member States will be mandated to offer citizens and businesses digital wallets, which can link their national digital identities with proof of other personal attributes like driving licenses, diplomas, and bank accounts. These wallets may be issued either by public authorities or recognised private entities. The aim is to provide Europeans with full control over their data while accessing online services, eliminating unnecessary data sharing. Service providers legally obliged to identify their customers unequivocally will be obliged to accept the wallet for authentication. The EU Digital Identity Wallets will build on national systems that already exist in some Member States. The new regulation establishes that digital identities will continue to be provided by Member States. The European Digital Identity Wallet builds on this basis, expanding the functionalities and usability of national eIDs and ensuring mutual recognition of national wallets by the other member states. It will also promote a harmonised security approach, facilitating widespread acceptance of digital identities throughout the EU. This approach will be the cornerstone of the regulation, granting both citizens and online service providers with a common technical ",
+      "tance of digital identities throughout the EU. This approach will be the cornerstone of the regulation, granting both citizens and online service providers with a common technical architecture, reference framework, and standards. This harmonisation ensures the recognition and acceptance of digital identity solutions throughout the EU, fostering trust and interoperability. fix-empty fix-empty Aligned with existing cybersecurity legislation, the regulation mandates compliance with cybersecurity requirements, bolstering confidence in digital identity solutions. Additionally, it enables the issuance of electronic attestations by public bodies, promoting the pan-European recognition of credentials in electronic form while prioritising data privacy. Beyond mere identification, the regulation will expand the scope of trust services to include recording of electronic data in an electronic ledger, the management of remote electronic signature and the creation devices or remote electronic seal creation devices. The European Digital Identity Cooperation Group supports the implementation of the EUDI Regulation, provides guidance to the Commission, and engages with the Commission and other relevant stakeholders to develop a common Union Toolbox. Main benefits of the EU Digital Identity Wallets Citizens and businesses: User control: Citizens will have the power to choose which aspects of their identity and data they share with third parties, ensuring privacy and control over personal information. Widespread usability: The EU Digital Identity Wallets will be available across the EU for accessing public and private digital services, making online interactions more seamless and efficient. Transparency and security: the EU digital wallets will be open-source licensed, ensuring transparen",
+      "rivate digital services, making online interactions more seamless and efficient. Transparency and security: the EU digital wallets will be open-source licensed, ensuring transparency and security. Users will be reassured that their data is handled securely, with measures in place to prevent misuse or illegal tracking. Ease of use: The wallets will offer a user-friendly interface, allowing individuals to easily manage their digital identities and access services. Creating qualified eSignatures for non-professional use will be free, enhancing accessibility. Smooth onboarding: Citizens will be able to use national eID schemes to register for the wallets, ensuring a smooth transition to digital identity management. a) Governments: Improved access to digital services: The wallets can streamline the process of identity verification, making it easier for citizens to access government services online and boost uptake. Enhance fraud prevention: By providing a secure and verifiable means of identity, it can help reduce identity theft and related fraud as regards government services. Improves security: The overall security of citizen data will be enhanced and the risk of breaches reduced. b) Providers of digital services: Improve security and privacy: The wallets can reduce the risk associated with liability for traditional authentication methods. Reduce cost of authentication: The wallets can lower the costs associated with identity verification processes by simplifying and automating them. Avoid relying on competing big platforms: Service providers will have to rely less on identity services with unclear use of the obtained user data. c) Society: Increased online transactions: With easier and more secure verification, people may be more inclined to engage in online transactions.",
+      "ar use of the obtained user data. c) Society: Increased online transactions: With easier and more secure verification, people may be more inclined to engage in online transactions. New business opportunities: The adoption of Identity Wallets can spur innovation, leading to new services and products. Resource reallocation: Resources previously dedicated to manual verification processes can be redirected to more productive uses. Economic growth: Overall, greater adoption of online transactions, new business opportunities and an improved resource allocation can contribute to overall economic stability and growth. The introduction of European Digital Identity Wallets will mark a significant milestone in Europe's digitalisation journey. Collectively, these aspects form a robust framework for a European digital identity, ensuring universal access, trustworthiness, security, and interoperability across the European Union. fix-empty fix-empty Next steps Regulation (EU) 2024/1183 establishing the European Digital Identity Framework has entered into force. The framework mandates Member States to provide EU Digital Identity (eID) Wallets to citizens by the end of 2026 in line with the Regulation and Implementing Regulations adopted. Quick Links European Digital Identity Wallet - Fact page Q&A Digital Identity EU Digital Identity Wallet Technical specifications Follow us DigitalEU on Mastodon EU Digital Identity Wallet on LinkedIn EU Digital Identity Wallet on X Related Content Big Picture Electronic identification - eID Electronic identification (eID) is one of the tools to ensure secure access to online services and to carry out electronic transactions in a safer way. Dig deeper European Digital Identity Cooperation Group The European Digital Identity Cooperation Group supports t",
+      " services and to carry out electronic transactions in a safer way. Dig deeper European Digital Identity Cooperation Group The European Digital Identity Cooperation Group supports the implementation of the EU digital... Last update 24 November 2026 Print as PDF Shaping Europe’s digital futureThis site is managed by:Directorate-General for Communications Networks, Content and Technology Digital EU on Mastadon Digital EU on LinkedIn Digital EU on Facebook Digital EU on Youtube Digital EU on Instagram Digital EU on X About us Privacy statement Copyright notice About Directorate-General CONNECT Language Policy Follow the European Commission Mastodon LinkedIn Bluesky Facebook Youtube Other Contact us Report an IT vulnerability Languages on our websites Cookies Privacy policy Legal notice Accessibility"
+    ],
+    "chunk_count": 6,
+    "chunk_review_status": "reviewed_unverified",
+    "http_date": "Fri, 18 Dec 2026 13:52:26 GMT",
+    "reviews": {
+      "qwen": [
+        {
+          "id": "S2:C1",
+          "answer": "0",
+          "status": "irrelevant"
+        },
+        {
+          "id": "S2:C2",
+          "answer": "0",
+          "status": "irrelevant"
+        },
+        {
+          "id": "S2:C3",
+          "answer": "0",
+          "status": "irrelevant"
+        },
+        {
+          "id": "S2:C4",
+          "answer": "0",
+          "status": "irrelevant"
+        },
+        {
+          "id": "S2:C5",
+          "answer": "0",
+          "status": "irrelevant"
+        },
+        {
+          "id": "S2:C6",
+          "answer": "0",
+          "status": "irrelevant"
+        }
+      ],
+      "smol": [
+        {
+          "id": "S2:C1",
+          "answer": "1",
+          "status": "selected",
+          "quote": "European Digital Identity (EUDI) Regulation | Shaping Europe’s digital future Skip to main content enSelect your languageClose bgбългарски esespañol csčeština dadansk deDeutsch eteesti elελληνικά enEn"
+        },
+        {
+          "id": "S2:C2",
+          "answer": "1",
+          "status": "selected",
+          "quote": " Yet, there was no requirement for Member States to develop a national electronic identification. Interoperability was achieved only by implementing a interoperability superstructure connecting the va"
+        },
+        {
+          "id": "S2:C3",
+          "answer": "1",
+          "status": "selected",
+          "quote": "tance of digital identities throughout the EU. This approach will be the cornerstone of the regulation, granting both citizens and online service providers with a common technical architecture, refere"
+        },
+        {
+          "id": "S2:C4",
+          "answer": "1",
+          "status": "selected",
+          "quote": "rivate digital services, making online interactions more seamless and efficient. Transparency and security: the EU digital wallets will be open-source licensed, ensuring transparency and security. Use"
+        },
+        {
+          "id": "S2:C5",
+          "answer": "1",
+          "status": "selected",
+          "quote": "ar use of the obtained user data. c) Society: Increased online transactions: With easier and more secure verification, people may be more inclined to engage in online transactions. New business opport"
+        },
+        {
+          "id": "S2:C6",
+          "answer": "1",
+          "status": "selected",
+          "quote": " services and to carry out electronic transactions in a safer way. Dig deeper European Digital Identity Cooperation Group The European Digital Identity Cooperation Group supports the implementation of"
+        }
+      ]
+    }
+  }
+]
