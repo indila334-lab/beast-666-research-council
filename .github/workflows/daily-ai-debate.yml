@@ -18,7 +18,7 @@ concurrency:
 jobs:
   two-real-models:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 180  # Two sequential passes over long specifications plus five debate turns
     steps:
       - name: Checkout public research lab
         uses: actions/checkout@v4
