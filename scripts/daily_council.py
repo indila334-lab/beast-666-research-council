@@ -73,6 +73,39 @@ def extract_excerpt(raw: bytes, content_type: str, focus: list[str]) -> str:
     return "\n".join(selected)[:1900]
 
 
+def source_chunks(raw: bytes, content_type: str, size: int = 1800, overlap: int = 180) -> list[str]:
+    """Preserve the complete extracted text in overlapping, ordered fragments."""
+    if not 0 <= overlap < size:
+        raise ValueError("invalid chunk size or overlap")
+    doc = raw.decode("utf-8", errors="replace")
+    if "html" in content_type.lower():
+        parser = _TextParser()
+        parser.feed(doc)
+        doc = "".join(parser.parts)
+    doc = " ".join(doc.split())
+    parts = []
+    start = 0
+    while start < len(doc):
+        end = min(start + size, len(doc))
+        parts.append(doc[start:end])
+        if end == len(doc):
+            break
+        start = end - overlap
+    return parts
+
+
+def reject_error_page(final: str, raw: bytes, content_type: str) -> None:
+    path = urlsplit(final).path.lower().rstrip("/")
+    if re.search(r"/(?:page-not-found|404|access-denied|login|sign-in)$", path):
+        raise ValueError("error or authentication landing page")
+    if "html" in content_type.lower():
+        doc = raw.decode("utf-8", errors="replace")
+        for heading in re.findall(r"<(?:title|h1)\b[^>]*>(.*?)</(?:title|h1)>", doc, re.I | re.S):
+            heading = re.sub(r"<[^>]+>", "", heading).strip()
+            if re.match(r"(?:404\b|page not found\b|document not found\b|access denied\b|sign in\b|log in\b)", heading, re.I):
+                raise ValueError("error or authentication heading")
+
+
 def fetch_source(url: str, focus: list[str], now: str) -> dict:
     item = {"url": url, "retrieved_at_utc": now, "status": "unavailable",
             "sha256": None, "excerpt": "", "error": None}
@@ -92,12 +125,16 @@ def fetch_source(url: str, focus: list[str], now: str) -> dict:
             raw = response.read(MAX_SOURCE_BYTES + 1)
             if len(raw) > MAX_SOURCE_BYTES:
                 raise ValueError("source above maximum byte limit")
+            reject_error_page(final, raw, ctype)
+            chunks = source_chunks(raw, ctype)
             snippet = extract_excerpt(raw, ctype, focus)
             if len(snippet) < 70:
                 raise ValueError("no usable source text")
             item.update({"status": "retrieved_unreviewed", "final_url": final,
                          "sha256": hashlib.sha256(raw).hexdigest(),
                          "excerpt": snippet,
+                         "chunks": chunks, "chunk_count": len(chunks),
+                         "chunk_review_status": "not_reviewed",
                          "http_date": response.headers.get("Date")})
     except Exception as exc:
         item["error"] = type(exc).__name__ + ": " + str(exc)[:180]
