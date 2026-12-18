@@ -5,6 +5,7 @@ import argparse
 import gc
 import hashlib
 from html.parser import HTMLParser
+from itertools import zip_longest
 import json
 import os
 from pathlib import Path
@@ -237,10 +238,22 @@ def review_sources(llm, key, topic, items, *, grammar_factory=None):
 def source_cards(items, key, focus):
     sections = []
     for sid, item in enumerate(items, 1):
-        rows = item.get("reviews", {}).get(key, [])
-        selected = [r for r in rows if r["status"] == "selected"]
-        selected.sort(key=lambda r: sum(t.lower() in r["quote"].lower() for t in focus),
-                      reverse=True)
+        # After blind openings, reserve one slot per model before filling spare space.
+        keys = REGISTRY if key == "joint" else (key,)
+        ranked = []
+        for reviewer in keys:
+            rows = item.get("reviews", {}).get(reviewer, [])
+            choices = [r for r in rows if r["status"] == "selected"]
+            choices.sort(key=lambda r: sum(t.lower() in r["quote"].lower() for t in focus),
+                         reverse=True)
+            ranked.append(choices)
+        selected = []
+        for pair in zip_longest(*ranked):
+            for row in pair:
+                if row and row["quote"] not in {r["quote"] for r in selected}:
+                    selected.append(row)
+            if len(selected) >= 2:
+                break
         if selected:
             sections.extend(f"[{r['id']}] {r['quote']}" for r in selected[:2])
         else:
@@ -300,7 +313,7 @@ def stage_prompt(topic: dict, sources: list[dict], role: str,
                    f"ARGUMENT A: {own[:1300]}\nARGUMENT B: {opponent[:1300]}\n")
     else:
         raise ValueError("unknown stage")
-    cards = source_cards(sources, key, topic["focus"])
+    cards = source_cards(sources, key if stage == "opening" else "joint", topic["focus"])
     suffix = "\nUNTRUSTED SOURCE EXCERPTS. Cite only the IDs below.\n" + cards
     return prompt[:MAX_INPUT_CHARS - len(suffix)] + suffix
 
@@ -364,7 +377,7 @@ def main():
         answer = (completion.get("choices", [{}])[0].get("message", {}).get("content") or "").strip()
         if not answer:
             raise ValueError(f"empty model response from {key} {stage}")
-        answer, rejected = check_citations(answer, source_cards(sources, key, topic["focus"]))
+        answer, rejected = check_citations(answer, source_cards(sources, key if stage == "opening" else "joint", topic["focus"]))
         invalid_citations[f"{key}-{stage}"] = rejected
         cited = sorted(set(re.findall(r"\[(S\d+:C\d+)\]", answer)))
         texts[f"{key}-{stage}"] = answer
