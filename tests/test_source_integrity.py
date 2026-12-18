@@ -151,3 +151,8 @@ class ReviewTests(unittest.TestCase):
             self.assertEqual(item["reviews"]["smol"][1]["quote"], item["chunks"][1][:200])
             self.assertNotIn("Evidence [S1:C1]", prompts[5])
             self.assertIn("[NOT VERIFIED]", (day / "qwen-synthesis.md").read_text())
+
+    def test_evidence_label_is_not_a_citation(self):
+        for text in ("EVIDENCE: unsupported", "EVIDENCE: unsupported [S2:C99]"):
+            cleaned, _ = self.d.check_citations(text, "[S2:C1] a passage")
+            self.assertTrue(cleaned.startswith("[NOT VERIFIED] No valid chunk citation."))
