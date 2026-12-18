@@ -156,3 +156,16 @@ class ReviewTests(unittest.TestCase):
         for text in ("EVIDENCE: unsupported", "EVIDENCE: unsupported [S2:C99]"):
             cleaned, _ = self.d.check_citations(text, "[S2:C1] a passage")
             self.assertTrue(cleaned.startswith("[NOT VERIFIED] No valid chunk citation."))
+
+    def test_synthesis_can_use_other_reviewers_evidence(self):
+        self.review("qwen", "0", "0", "0")
+        self.review("smol", "0", "1", "1")
+        opening = self.d.stage_prompt(self.topic, self.items, "role", "opening")
+        self.assertNotIn("another detail", opening)
+        for stage in ("reply", "synthesis"):
+            prompt = self.d.stage_prompt(self.topic, self.items, "role", stage)
+            self.assertIn("[S2:C2] another detail", prompt)
+        self.review("qwen", "2", "0", "1")
+        joint = self.d.source_cards(self.items, "joint", self.topic["focus"])
+        self.assertIn("[S2:C1]", joint)
+        self.assertIn("[S2:C2]", joint)
