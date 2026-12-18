@@ -258,7 +258,10 @@ def check_citations(answer, cards):
         invalid.append(match[0])
         return "[NOT VERIFIED]"
 
-    return re.sub(r"\[(S\d+[^\]\n]*)\]", check, answer, flags=re.I), invalid
+    cleaned = re.sub(r"\[(S\d+[^\]\n]*)\]", check, answer, flags=re.I)
+    if not re.search(r"\[S\d+:C\d+\]", cleaned):
+        cleaned = "[NOT VERIFIED] No valid chunk citation.\n" + cleaned
+    return cleaned, invalid
 
 
 def stage_prompt(topic: dict, sources: list[dict], role: str,
