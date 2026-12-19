@@ -3,9 +3,22 @@
   "type": "durable_public_council_index",
   "scope": "Completed local-agent debate records only; no personal XiaoZhi chat history, no automatic Grok or ChatGPT PR import",
   "evidence_status": "UNVERIFIED AI-generated interpretations; read original records and primary sources before relying on claims",
-  "updated_from_day_utc": "2026-12-18",
-  "rounds_retained": 4,
+  "updated_from_day_utc": "2026-12-19",
+  "rounds_retained": 5,
   "rounds_newest_first": [
+    {
+      "date": "2026-12-19",
+      "topic_id": "transaction-consent",
+      "question": "Does technical binding of a credential to transaction data imply compulsory use of a wallet, or is user consent and choice specified? Identify limits and implementation gaps.",
+      "model_generated_synthesis_unverified": "**AGREED: Evidence both models accept; DISPUTED: a specific unresolved disagreement (or say none); NOT PROVEN: exactly what cannot be concluded from these excerpts; NEXT QUESTION: a different, source-checkable follow-up that tests this gap.**\n\n**ARGUMENT A: QWEN: [NOT VERIFIED] No valid chunk citation. CLAIM: One tentative mechanism is that the Wallet is not controlled by the Verifier, as stated in Section 5.2. However, this does not specify user consent and choice.**\n\n**EVIDENCE: The Wallet is not controlled by the Verifier and the Verifier MUST perform its own security checks on the returned Credentials and Presentations. (S1:C79)**\n\n**GAP: The exact source ID is not provided for this claim, making it not verified.**\n\n**NEXT TEST: To verify this claim, we need to find an exact source that specifies the exact mechanism of the Wallet's independence from the Verifier and the Verifier's own security checks on the Credentials and Presentations.**\n\n**ARGUMENT B: SMOL: CLAIM: Technical binding of a credential to transaction data implies compulsory use of a wallet, or is user consent and choice specified?**\n\n**EVIDENCE: The source excerpt [S1:C12] states that the End-User has consented to the technical binding of a credential to transaction data. It then sends the Authorization Response to the Verifier, containing the Presentation(s) in the vp_token parameter.**\n\n**GAP: The source ex",
+      "next_source_check_proposed_unverified": "To verify this claim, we need to find an exact source that specifies the exact mechanism of the Wallet's independence from the Verifier and the Verifier's own security checks on the Credentials and Presentations.**",
+      "models": [
+        "Qwen2.5-1.5B",
+        "SmolLM2-1.7B"
+      ],
+      "source": "https://github.com/indila334-lab/beast-666-research-council/tree/main/reports/daily/2026-12-19",
+      "last_run_id": "50491652876"
+    },
     {
       "date": "2026-12-18",
       "topic_id": "product-vs-person",
