@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-20",
+  "topic_id": "ofac-audit",
+  "status": "completed_unverified_model_debate",
+  "actual_inference_turns": 5,
+  "agents": [
+    "qwen",
+    "smol"
+  ],
+  "automatically_retrieved_sources": 2,
+  "chunk_review_calls": 10,
+  "total_inference_calls": 15,
+  "rejected_citations": {
+    "qwen-opening": [],
+    "smol-opening": [],
+    "smol-reply": [],
+    "qwen-reply": [],
+    "qwen-synthesis": []
+  },
+  "manual_source_verification": false,
+  "model_weights": {
+    "qwen": {
+      "model": "Qwen2.5-1.5B-Instruct",
+      "repo": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+      "filename": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+      "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e"
+    },
+    "smol": {
+      "model": "SmolLM2-1.7B-Instruct",
+      "repo": "bartowski/SmolLM2-1.7B-Instruct-GGUF",
+      "filename": "SmolLM2-1.7B-Instruct-Q4_K_M.gguf",
+      "sha256": "77665ea4815999596525c636fbeb56ba8b080b46ae85efef4f0d986a139834d7"
+    }
+  },
+  "github_run_id": "50630016421",
+  "generated_utc": "2026-12-20T13:22:22.154245+00:00"
+}

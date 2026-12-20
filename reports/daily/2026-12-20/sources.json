@@ -1,0 +1,103 @@
+[
+  {
+    "url": "https://ofac.treasury.gov/faqs/32",
+    "retrieved_at_utc": "2026-12-20T13:19:26.864488+00:00",
+    "status": "retrieved_unreviewed",
+    "sha256": "74e8b0c6ceaad570e9f2d482ca349eb3bf3ffd71755e0fd94f013d6f45d24da4",
+    "excerpt": "32. How does a financial institution block an account or a funds transfer? | Office of Foreign Assets Control\nAn official website of the United States government\n32. How does a financial institution block an account or a funds transfer?\nOnce it is determined that funds need to be blocked, the funds must be placed into a segregated, interest-bearing account on a U.S. financial institution's books, from which only OFAC-authorized debits may be made. The holder of the blocked funds must then report the funds as blocked property to OFAC through the OFAC Reporting System (ORS) within 10 business days, pursuant to 31 CFR § 501.603. To register for access, or to log in to ORS, please see the OFAC Reporting System page on OFAC's website.\nWhen blocking funds, some institutions open separate accounts for each blocked transaction, while others opt for blocked omnibus accounts. Either method is consistent with regulatory requirements, provided there is a clear audit trail, including so the institution can later unblock specific funds with the appropriate interest, if authorized to do so. Please note, pursuant to 31 CFR § 501.603(d)(1), institutions maintaining blocked funds in omnibus accounts must include in their Annual Report of Blocked Property a disaggregated list showing each blocked asset contained within the omnibus account. For more information on annual reporting of blocked property, see FAQ 50.\nPlease see OFAC's answers to FAQs on Filing Reports with OFAC for more information. For information on blocking digital currency, see FAQ 646. For information on blocking within the insurance industry, see FAQ 62. If, after reviewing this guidance, you have questions about blocking funds in other contexts, please contact the OFAC Compliance Hotline.",
+    "error": null,
+    "final_url": "https://ofac.treasury.gov/faqs/32",
+    "chunks": [
+      "32. How does a financial institution block an account or a funds transfer? | Office of Foreign Assets Control Skip to main content An official website of the United States government Here’s how you know Here’s how you know The .gov means it's official. Federal government websites often end in .gov or .mil. Before sharing sensitive information, make sure you're on a federal government site. The site is secure. The https:// ensures that you are connecting to the official website and that any information you provide is encrypted and transmitted securely. U.S. Department of the TreasuryRead the latest Treasury newsOffice of Foreign Assets ControlA Part of Treasury's Office of Terrorism andFinancial Intelligence MENU About OFAC History Introductory Document Video Overview Recent Actions Sanctions Lists Sanctions List Service Specially Designated Nationals (SDN) List Consolidated Sanctions List (Non-SDN Lists) Other OFAC Sanctions Lists Sanctions List Search Sanctions Programs Russia-related Sanctions Iran Sanctions North Korea Sanctions Cuba Sanctions Counter Narcotics Sanctions Cyber-related Sanctions Venezuela-related Sanctions Complete List of Sanctions Programs and Country Information Submit a Report Contact Us Search Enter Search Term(s): Breadcrumb Home Frequently Asked Questions 32 Specially Designated Nationals List (SDN List) Consolidated Sanctions List (Non-SDN Lists) Additional Sanctions Lists Search OFAC's Sanctions Lists Sanctions Programs and Country Information Recent Actions OFAC License Application Page Additional OFAC Resources Frequently Asked Questions Civil Penalties and Enforcement Information OFAC Reporting System Selected General Licenses Issued by OFAC Contact OFAC Blocking and Rejecting Transactions 32. How does a financial institution block an acco",
+      "ement Information OFAC Reporting System Selected General Licenses Issued by OFAC Contact OFAC Blocking and Rejecting Transactions 32. How does a financial institution block an account or a funds transfer? Answer Once it is determined that funds need to be blocked, the funds must be placed into a segregated, interest-bearing account on a U.S. financial institution's books, from which only OFAC-authorized debits may be made. The holder of the blocked funds must then report the funds as blocked property to OFAC through the OFAC Reporting System (ORS) within 10 business days, pursuant to 31 CFR § 501.603. To register for access, or to log in to ORS, please see the OFAC Reporting System page on OFAC's website. When blocking funds, some institutions open separate accounts for each blocked transaction, while others opt for blocked omnibus accounts. Either method is consistent with regulatory requirements, provided there is a clear audit trail, including so the institution can later unblock specific funds with the appropriate interest, if authorized to do so. Please note, pursuant to 31 CFR § 501.603(d)(1), institutions maintaining blocked funds in omnibus accounts must include in their Annual Report of Blocked Property a disaggregated list showing each blocked asset contained within the omnibus account. For more information on annual reporting of blocked property, see FAQ 50. Please see OFAC's answers to FAQs on Filing Reports with OFAC for more information. For information on blocking digital currency, see FAQ 646. For information on blocking within the insurance industry, see FAQ 62. If, after reviewing this guidance, you have questions about blocking funds in other contexts, please contact the OFAC Compliance Hotline. Date Updated: October 26, 2026Date ReleasedSeptember 10,",
+      "ewing this guidance, you have questions about blocking funds in other contexts, please contact the OFAC Compliance Hotline. Date Updated: October 26, 2026Date ReleasedSeptember 10, 2002 Office of Terrorism and Financial Intelligence Additional Resources Privacy Act Small Business Contacts Budget and Performance TreasuryDirect.gov Securities/Bonds Freedom of Information Act (FOIA) No FEAR Act Data Whistleblower Protection Helpful OFAC Links Sign Up For OFAC E-mail Alerts Contact OFAC Dealing with an \"OFAC Alert\" Appeal an OFAC designation or other listing Other Government Sites USA.gov USAJOBS.gov OPM.gov MyMoney.gov Data.gov Footer Privacy Policy Google Privacy Site Policies and Notices Accessibility"
+    ],
+    "chunk_count": 3,
+    "chunk_review_status": "reviewed_unverified",
+    "http_date": "Sun, 20 Dec 2026 13:19:26 GMT",
+    "reviews": {
+      "qwen": [
+        {
+          "id": "S1:C1",
+          "answer": "0",
+          "status": "irrelevant"
+        },
+        {
+          "id": "S1:C2",
+          "answer": "1",
+          "status": "selected",
+          "quote": "ement Information OFAC Reporting System Selected General Licenses Issued by OFAC Contact OFAC Blocking and Rejecting Transactions 32. How does a financial institution block an account or a funds trans"
+        },
+        {
+          "id": "S1:C3",
+          "answer": "0",
+          "status": "irrelevant"
+        }
+      ],
+      "smol": [
+        {
+          "id": "S1:C1",
+          "answer": "3",
+          "status": "selected",
+          "quote": "e is secure. The https:// ensures that you are connecting to the official website and that any information you provide is encrypted and transmitted securely. U.S. Department of the TreasuryRead the la"
+        },
+        {
+          "id": "S1:C2",
+          "answer": "1",
+          "status": "selected",
+          "quote": "ement Information OFAC Reporting System Selected General Licenses Issued by OFAC Contact OFAC Blocking and Rejecting Transactions 32. How does a financial institution block an account or a funds trans"
+        },
+        {
+          "id": "S1:C3",
+          "answer": "1",
+          "status": "selected",
+          "quote": "ewing this guidance, you have questions about blocking funds in other contexts, please contact the OFAC Compliance Hotline. Date Updated: October 26, 2026Date ReleasedSeptember 10, 2002 Office of Terr"
+        }
+      ]
+    }
+  },
+  {
+    "url": "https://ofac.treasury.gov/faqs/33",
+    "retrieved_at_utc": "2026-12-20T13:19:26.864488+00:00",
+    "status": "retrieved_unreviewed",
+    "sha256": "e8dcccaccac138e4191193c9554e1b6edfd77708b0e9e616fd172373aaf5825a",
+    "excerpt": "33. How much interest do I have to pay on the blocked funds? | Office of Foreign Assets Control\n33. How much interest do I have to pay on the blocked funds?\nOFAC regulations require that blocked funds earn interest at a commercially reasonable rate, i.e., at a rate currently offered to other depositors on deposits or instruments of comparable size and maturity.\n34. Can my financial institution deduct service charges from a blocked account?\n41. Should an organization notify its customer that it blocked their property, and, if so, how does the organization explain it to the customer?\n32. How does a financial institution block an account or a funds transfer?",
+    "error": null,
+    "final_url": "https://ofac.treasury.gov/faqs/33",
+    "chunks": [
+      "33. How much interest do I have to pay on the blocked funds? | Office of Foreign Assets Control Skip to main content An official website of the United States government Here’s how you know Here’s how you know The .gov means it's official. Federal government websites often end in .gov or .mil. Before sharing sensitive information, make sure you're on a federal government site. The site is secure. The https:// ensures that you are connecting to the official website and that any information you provide is encrypted and transmitted securely. U.S. Department of the TreasuryRead the latest Treasury newsOffice of Foreign Assets ControlA Part of Treasury's Office of Terrorism andFinancial Intelligence MENU About OFAC History Introductory Document Video Overview Recent Actions Sanctions Lists Sanctions List Service Specially Designated Nationals (SDN) List Consolidated Sanctions List (Non-SDN Lists) Other OFAC Sanctions Lists Sanctions List Search Sanctions Programs Russia-related Sanctions Iran Sanctions North Korea Sanctions Cuba Sanctions Counter Narcotics Sanctions Cyber-related Sanctions Venezuela-related Sanctions Complete List of Sanctions Programs and Country Information Submit a Report Contact Us Search Enter Search Term(s): Breadcrumb Home Frequently Asked Questions 33 Specially Designated Nationals List (SDN List) Consolidated Sanctions List (Non-SDN Lists) Additional Sanctions Lists Search OFAC's Sanctions Lists Sanctions Programs and Country Information Recent Actions OFAC License Application Page Additional OFAC Resources Frequently Asked Questions Civil Penalties and Enforcement Information OFAC Reporting System Selected General Licenses Issued by OFAC Contact OFAC Blocking and Rejecting Transactions 33. How much interest do I have to pay on the blocked funds? Ans",
+      "ion OFAC Reporting System Selected General Licenses Issued by OFAC Contact OFAC Blocking and Rejecting Transactions 33. How much interest do I have to pay on the blocked funds? Answer OFAC regulations require that blocked funds earn interest at a commercially reasonable rate, i.e., at a rate currently offered to other depositors on deposits or instruments of comparable size and maturity. Date Updated: October 26, 2026Date ReleasedSeptember 10, 2002 Similar FAQs 34. Can my financial institution deduct service charges from a blocked account? 41. Should an organization notify its customer that it blocked their property, and, if so, how does the organization explain it to the customer? 32. How does a financial institution block an account or a funds transfer? 53. When a customer wants to transfer funds to a sanctioned party or country, how does a financial institution differentiate between an \"inquiry\" by a customer and a \"payment instruction\"? 36. When should I reject a transaction rather than block it? 35. Do all OFAC programs involve blocking property? Office of Terrorism and Financial Intelligence Additional Resources Privacy Act Small Business Contacts Budget and Performance TreasuryDirect.gov Securities/Bonds Freedom of Information Act (FOIA) No FEAR Act Data Whistleblower Protection Helpful OFAC Links Sign Up For OFAC E-mail Alerts Contact OFAC Dealing with an \"OFAC Alert\" Appeal an OFAC designation or other listing Other Government Sites USA.gov USAJOBS.gov OPM.gov MyMoney.gov Data.gov Footer Privacy Policy Google Privacy Site Policies and Notices Accessibility"
+    ],
+    "chunk_count": 2,
+    "chunk_review_status": "reviewed_unverified",
+    "http_date": "Sun, 20 Dec 2026 13:19:27 GMT",
+    "reviews": {
+      "qwen": [
+        {
+          "id": "S2:C1",
+          "answer": "0",
+          "status": "irrelevant"
+        },
+        {
+          "id": "S2:C2",
+          "answer": "0",
+          "status": "irrelevant"
+        }
+      ],
+      "smol": [
+        {
+          "id": "S2:C1",
+          "answer": "3",
+          "status": "selected",
+          "quote": "he https:// ensures that you are connecting to the official website and that any information you provide is encrypted and transmitted securely. U.S. Department of the TreasuryRead the latest Treasury "
+        },
+        {
+          "id": "S2:C2",
+          "answer": "1",
+          "status": "selected",
+          "quote": "ion OFAC Reporting System Selected General Licenses Issued by OFAC Contact OFAC Blocking and Rejecting Transactions 33. How much interest do I have to pay on the blocked funds? Answer OFAC regulations"
+        }
+      ]
+    }
+  }
+]

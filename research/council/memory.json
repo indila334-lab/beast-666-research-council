@@ -3,9 +3,22 @@
   "type": "durable_public_council_index",
   "scope": "Completed local-agent debate records only; no personal XiaoZhi chat history, no automatic Grok or ChatGPT PR import",
   "evidence_status": "UNVERIFIED AI-generated interpretations; read original records and primary sources before relying on claims",
-  "updated_from_day_utc": "2026-12-19",
-  "rounds_retained": 5,
+  "updated_from_day_utc": "2026-12-20",
+  "rounds_retained": 6,
   "rounds_newest_first": [
+    {
+      "date": "2026-12-20",
+      "topic_id": "ofac-audit",
+      "question": "What do OFAC's requirements for blocked funds, reports, and interest-bearing accounts establish, and what do they NOT establish about universal financial exclusion?",
+      "model_generated_synthesis_unverified": "[NOT VERIFIED] No valid chunk citation.\nAGREED: Evidence both models accept.\nDISPUTED: A specific unresolved disagreement.\nNOT PROVEN: Exactly what cannot be concluded from these excerpts.\nNEXT QUESTION: What are the specific mechanisms OFAC uses to block funds, reports, and interest-bearing accounts, and how do these mechanisms contribute to universal financial exclusion?",
+      "next_source_check_proposed_unverified": "What are the specific mechanisms OFAC uses to block funds, reports, and interest-bearing accounts, and how do these mechanisms contribute to universal financial exclusion?",
+      "models": [
+        "Qwen2.5-1.5B",
+        "SmolLM2-1.7B"
+      ],
+      "source": "https://github.com/indila334-lab/beast-666-research-council/tree/main/reports/daily/2026-12-20",
+      "last_run_id": "50630016421"
+    },
     {
       "date": "2026-12-19",
       "topic_id": "transaction-consent",
