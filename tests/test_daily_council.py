@@ -16,6 +16,7 @@ class DailyCouncilTests(unittest.TestCase):
 
     def test_strict_external_source_allowlist(self):
         self.assertTrue(allowed_source("https://ofac.treasury.gov/faqs/36"))
+        self.assertTrue(allowed_source("https://manuscripts.csntm.org/manuscript/View/GA_P98"))
         for bad in ["http://ofac.treasury.gov/faqs/36",
                     "https://ofac.treasury.gov.evil.test/faqs/36",
                     "https://localhost/",
@@ -26,13 +27,18 @@ class DailyCouncilTests(unittest.TestCase):
 
     def test_agenda_unique_and_exhaustible(self):
         selected = self.agenda["topics"]
-        self.assertEqual(len(selected), 12)
+        self.assertEqual(len(selected), 13)
         done = set()
         for topic in selected:
             choice = choose_topic(self.agenda, done)
             self.assertEqual(choice["id"], topic["id"])
             done.add(topic["id"])
         self.assertIsNone(choose_topic(self.agenda, done))
+
+    def test_p98_is_next_after_the_six_original_completed_topics(self):
+        completed = {"identity-payment", "sanctions-block-reject", "age-verification",
+                     "product-vs-person", "transaction-consent", "ofac-audit"}
+        self.assertEqual(choose_topic(self.agenda, completed)["id"], "p98-egypt-dating-2026")
 
     def test_same_day_is_already_processed(self):
         with tempfile.TemporaryDirectory() as d:

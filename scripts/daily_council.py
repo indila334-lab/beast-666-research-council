@@ -19,6 +19,7 @@ from run_local_council import REGISTRY, ROOT
 ALLOWED_HOSTS = frozenset({
     "ofac.treasury.gov", "digital-strategy.ec.europa.eu",
     "openid.net", "ref.gs1.org", "www.biblegateway.com",
+    "manuscripts.csntm.org",
 })
 MAX_SOURCE_BYTES = 3000000
 SOURCE_TIMEOUT_SECONDS = 18

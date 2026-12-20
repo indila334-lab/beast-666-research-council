@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "policy": "One topic per calendar day; two independent openings, two cross-replies, one explicitly non-independent moderator synthesis. No promotion of AI claims to verified facts. Preapproved 12-topic bounded agenda.",
+  "policy": "One topic per calendar day; two independent openings, two cross-replies, one explicitly non-independent moderator synthesis. No promotion of AI claims to verified facts. Preapproved 13-topic bounded agenda.",
   "topics": [
     {
       "id": "identity-payment",
@@ -90,6 +90,23 @@
       "sources": [
         "https://ofac.treasury.gov/faqs/32",
         "https://ofac.treasury.gov/faqs/33"
+      ]
+    },
+    {
+      "id": "p98-egypt-dating-2026",
+      "question": "Evaluate the newly reported P98 fragment in Cairo: distinguish dating the first-use property document from dating the Revelation copy; explain why a reported median reuse interval of 19 years is not an exact date for this papyrus. Candida Moss, National Geographic, 18 Dec 2026, reports Lincoln Blumell's identification in spring 2026 and a proposed mid-to-late second-century date. The new Greek transcription has not been located; CSNTM catalog is the older known fragment, not the new discovery. What does the evidence support about circulation in Egypt, what does it not establish about 666/616 or prophecy fulfillment, and which original publication, material comparison or contrary evidence would change the dating? Treat news details as reported, not independently verified. News reference: https://www.nationalgeographic.com/newsletters/article/biblical-archaeology-discoveries-2026-stones-bones",
+      "focus": [
+        "papyrus",
+        "revelation",
+        "century",
+        "cairo",
+        "fragment",
+        "greek",
+        "date",
+        "arsinoe"
+      ],
+      "sources": [
+        "https://manuscripts.csntm.org/manuscript/View/GA_P98"
       ]
     },
     {
