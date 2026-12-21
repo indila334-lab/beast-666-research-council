@@ -3,9 +3,22 @@
   "type": "durable_public_council_index",
   "scope": "Completed local-agent debate records only; no personal XiaoZhi chat history, no automatic Grok or ChatGPT PR import",
   "evidence_status": "UNVERIFIED AI-generated interpretations; read original records and primary sources before relying on claims",
-  "updated_from_day_utc": "2026-12-20",
-  "rounds_retained": 6,
+  "updated_from_day_utc": "2026-12-21",
+  "rounds_retained": 7,
   "rounds_newest_first": [
+    {
+      "date": "2026-12-21",
+      "topic_id": "p98-egypt-dating-2026",
+      "question": "Evaluate the newly reported P98 fragment in Cairo: distinguish dating the first-use property document from dating the Revelation copy; explain why a reported median reuse interval of 19 years is not an exact date for this papyrus. Candida Moss, National Geographic, 18 Dec 2026, reports Lincoln Blumell's identification in spring 2026 and a proposed mid-to-late second-century date. The new Greek tra",
+      "model_generated_synthesis_unverified": "[NOT VERIFIED] No valid chunk citation.\nAGREED: Evidence both models accept.\nDISPUTED: A specific unresolved disagreement.\nNOT PROVEN: Exactly what cannot be concluded from these excerpts.\nNEXT QUESTION: A different, source-checkable follow-up that tests this gap.",
+      "next_source_check_proposed_unverified": "A different, source-checkable follow-up that tests this gap.",
+      "models": [
+        "Qwen2.5-1.5B",
+        "SmolLM2-1.7B"
+      ],
+      "source": "https://github.com/indila334-lab/beast-666-research-council/tree/main/reports/daily/2026-12-21",
+      "last_run_id": "50850649560"
+    },
     {
       "date": "2026-12-20",
       "topic_id": "ofac-audit",

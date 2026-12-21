@@ -1,0 +1,34 @@
+[
+  {
+    "url": "https://manuscripts.csntm.org/manuscript/View/GA_P98",
+    "retrieved_at_utc": "2026-12-21T16:52:35.606765+00:00",
+    "status": "retrieved_unreviewed",
+    "sha256": "a67ccd85b38bf4ca7e95af0083c1bdfd0d862610b3fe23007a460f3776d0b255",
+    "excerpt": "Location: Cairo, French Institute of Oriental Archaeology\nDescription: Possible second century manuscript of Revelation on papyrus; 1 fragment, single column, 19 lines per column.\n© 2022, Center for the Study of New Testament Manuscripts",
+    "error": null,
+    "final_url": "https://manuscripts.csntm.org/manuscript/View/GA_P98",
+    "chunks": [
+      "Manuscript P98 - CSNTM Menu Return to Homepage Switch to New Viewer < Back to Manuscript List OpenSeaDragon.aspx, ID=926 P98 Classification: Papyrus Date: 2nd Century Location: Cairo, French Institute of Oriental Archaeology Shelf Number: P. IFAO inv. 237b Content: Apocalypse/Revelation MS Feature: Fragmentary Image Description: Text Language: Greek Image Type: Digital Microfilm Material: Papyrus Description: Possible second century manuscript of Revelation on papyrus; 1 fragment, single column, 19 lines per column. Jump to Book Select One Rev Passage Search Search MS Feature Fragmentary Image Description Text Language Greek Image Type Digital Microfilm Material Papyrus Next Page > < Previous Page 2001 W. Plano Parkway STE 2450 Plano, TX 75075 USA Follow Us Facebook Twitter LinkedIn YouTube Privacy Policy | Terms of Use & Copyright © 2022, Center for the Study of New Testament Manuscripts"
+    ],
+    "chunk_count": 1,
+    "chunk_review_status": "reviewed_unverified",
+    "http_date": "Mon, 21 Dec 2026 16:52:35 GMT",
+    "reviews": {
+      "qwen": [
+        {
+          "id": "S1:C1",
+          "answer": "0",
+          "status": "irrelevant"
+        }
+      ],
+      "smol": [
+        {
+          "id": "S1:C1",
+          "answer": "1",
+          "status": "selected",
+          "quote": "Manuscript P98 - CSNTM Menu Return to Homepage Switch to New Viewer < Back to Manuscript List OpenSeaDragon.aspx, ID=926 P98 Classification: Papyrus Date: 2nd Century Location: Cairo, French Institute"
+        }
+      ]
+    }
+  }
+]
