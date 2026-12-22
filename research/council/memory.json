@@ -3,9 +3,22 @@
   "type": "durable_public_council_index",
   "scope": "Completed local-agent debate records only; no personal XiaoZhi chat history, no automatic Grok or ChatGPT PR import",
   "evidence_status": "UNVERIFIED AI-generated interpretations; read original records and primary sources before relying on claims",
-  "updated_from_day_utc": "2026-12-21",
-  "rounds_retained": 7,
+  "updated_from_day_utc": "2026-12-22",
+  "rounds_retained": 8,
   "rounds_newest_first": [
+    {
+      "date": "2026-12-22",
+      "topic_id": "digital-identity-rights",
+      "question": "Which EUDI Wallet provisions address voluntariness and discrimination, and what primary legal evidence would be required to claim mandatory universal identity checks?",
+      "model_generated_synthesis_unverified": "[NOT VERIFIED] No valid chunk citation.\n**AGREEMENT:** The EUDI Wallet provisions address voluntariness and discrimination through the establishment of a decentralized, open-source framework for digital identity management. This framework mandates Member States to provide EU Digital Identity (eID) Wallets by the end of 2024, ensuring transparency and security.\n\n**DISPUTED:** The exact primary legal evidence required to claim mandatory universal identity checks is not explicitly provided in the excerpts.\n\n**NOT PROVEN:** The specific details of the implementation plan and requirements for mandatory universal identity checks are not detailed in the provided excerpts.\n\n**NEXT QUESTION:** To falsify the claim, one would need to find a specific legal document or regulation that explicitly mandates universal identity checks, which would contradict the EU's stated goal of voluntary and decentralized identity management.",
+      "next_source_check_proposed_unverified": "To falsify the claim, one would need to find a specific legal document or regulation that explicitly mandates universal identity checks, which would contradict the EU's stated goal of voluntary and decentralized identity management.",
+      "models": [
+        "Qwen2.5-1.5B",
+        "SmolLM2-1.7B"
+      ],
+      "source": "https://github.com/indila334-lab/beast-666-research-council/tree/main/reports/daily/2026-12-22",
+      "last_run_id": "51089024892"
+    },
     {
       "date": "2026-12-21",
       "topic_id": "p98-egypt-dating-2026",
