@@ -3,9 +3,22 @@
   "type": "durable_public_council_index",
   "scope": "Completed local-agent debate records only; no personal XiaoZhi chat history, no automatic Grok or ChatGPT PR import",
   "evidence_status": "UNVERIFIED AI-generated interpretations; read original records and primary sources before relying on claims",
-  "updated_from_day_utc": "2026-12-22",
-  "rounds_retained": 8,
+  "updated_from_day_utc": "2026-12-23",
+  "rounds_retained": 9,
   "rounds_newest_first": [
+    {
+      "date": "2026-12-23",
+      "topic_id": "openid-status",
+      "question": "In a credential presentation, where are cryptographic validity, revocation status, relying-party policy and transaction authorization separate? Which parts are explicitly specified?",
+      "model_generated_synthesis_unverified": "[NOT VERIFIED] No valid chunk citation.\n**NOT PROVEN:** The sources do not provide explicit definitions or detailed specifications for cryptographic validity, revocation status, relying-party policy, and transaction authorization. More research is needed to confirm their exact definitions and how they are specified in the standards.",
+      "next_source_check_proposed_unverified": null,
+      "models": [
+        "Qwen2.5-1.5B",
+        "SmolLM2-1.7B"
+      ],
+      "source": "https://github.com/indila334-lab/beast-666-research-council/tree/main/reports/daily/2026-12-23",
+      "last_run_id": "51361055587"
+    },
     {
       "date": "2026-12-22",
       "topic_id": "digital-identity-rights",
