@@ -3,9 +3,22 @@
   "type": "durable_public_council_index",
   "scope": "Completed local-agent debate records only; no personal XiaoZhi chat history, no automatic Grok or ChatGPT PR import",
   "evidence_status": "UNVERIFIED AI-generated interpretations; read original records and primary sources before relying on claims",
-  "updated_from_day_utc": "2026-12-23",
-  "rounds_retained": 9,
+  "updated_from_day_utc": "2026-12-24",
+  "rounds_retained": 10,
   "rounds_newest_first": [
+    {
+      "date": "2026-12-24",
+      "topic_id": "historical-numbers",
+      "question": "What source-backed historical interpretation explains 666 and the textual variant 616 in Revelation 13, and what evidence would falsify modern numerology?",
+      "model_generated_synthesis_unverified": "[NOT VERIFIED] No valid chunk citation.\nAGREED: Evidence both models accept.\nDISPUTED: A specific unresolved disagreement.\nNOT PROVEN: Exactly what cannot be concluded from these excerpts.\nNEXT QUESTION: What specific mechanism or interpretation of the number 666 in Revelation 13:13-18 is supported by the New American Standard Bible (NASB)?",
+      "next_source_check_proposed_unverified": "What specific mechanism or interpretation of the number 666 in Revelation 13:13-18 is supported by the New American Standard Bible (NASB)?",
+      "models": [
+        "Qwen2.5-1.5B",
+        "SmolLM2-1.7B"
+      ],
+      "source": "https://github.com/indila334-lab/beast-666-research-council/tree/main/reports/daily/2026-12-24",
+      "last_run_id": "51608289955"
+    },
     {
       "date": "2026-12-23",
       "topic_id": "openid-status",
