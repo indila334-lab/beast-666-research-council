@@ -3,9 +3,22 @@
   "type": "durable_public_council_index",
   "scope": "Completed local-agent debate records only; no personal XiaoZhi chat history, no automatic Grok or ChatGPT PR import",
   "evidence_status": "UNVERIFIED AI-generated interpretations; read original records and primary sources before relying on claims",
-  "updated_from_day_utc": "2026-12-25",
-  "rounds_retained": 11,
+  "updated_from_day_utc": "2026-12-26",
+  "rounds_retained": 12,
   "rounds_newest_first": [
+    {
+      "date": "2026-12-26",
+      "topic_id": "offline-alternatives",
+      "question": "Which documented off-line or cash alternatives limit claims of universal economic lockout, and how should a rigorous test establish genuine availability vs mere theoretical possibility?",
+      "model_generated_synthesis_unverified": "[NOT VERIFIED] No valid chunk citation.\nAGREED: evidence both models accept.\nDISPUTED: a specific unresolved disagreement.\nNOT PROVEN: exactly what cannot be concluded from these excerpts.\nNEXT QUESTION: a different, source-checkable follow-up that tests this gap.",
+      "next_source_check_proposed_unverified": "a different, source-checkable follow-up that tests this gap.",
+      "models": [
+        "Qwen2.5-1.5B",
+        "SmolLM2-1.7B"
+      ],
+      "source": "https://github.com/indila334-lab/beast-666-research-council/tree/main/reports/daily/2026-12-26",
+      "last_run_id": "51958939951"
+    },
     {
       "date": "2026-12-25",
       "topic_id": "ai-voice-and-symbol",
