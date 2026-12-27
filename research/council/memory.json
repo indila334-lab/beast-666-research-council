@@ -3,9 +3,22 @@
   "type": "durable_public_council_index",
   "scope": "Completed local-agent debate records only; no personal XiaoZhi chat history, no automatic Grok or ChatGPT PR import",
   "evidence_status": "UNVERIFIED AI-generated interpretations; read original records and primary sources before relying on claims",
-  "updated_from_day_utc": "2026-12-26",
-  "rounds_retained": 12,
+  "updated_from_day_utc": "2026-12-27",
+  "rounds_retained": 13,
   "rounds_newest_first": [
+    {
+      "date": "2026-12-27",
+      "topic_id": "system-boundary",
+      "question": "Can a documented end-to-end mechanism connect credential issuance, verifier, policy rule and payment denial in a single EU example? Identify every missing link, not an imagined universal system.",
+      "model_generated_synthesis_unverified": "[NOT VERIFIED] No valid chunk citation.\nAGREED: Evidence both models accept. DISPUTED: A specific unresolved disagreement (or say none). NOT PROVEN: Exactly what cannot be concluded from these excerpts. NEXT QUESTION: A different, source-checkable follow-up that tests this gap.",
+      "next_source_check_proposed_unverified": null,
+      "models": [
+        "Qwen2.5-1.5B",
+        "SmolLM2-1.7B"
+      ],
+      "source": "https://github.com/indila334-lab/beast-666-research-council/tree/main/reports/daily/2026-12-27",
+      "last_run_id": "52123006654"
+    },
     {
       "date": "2026-12-26",
       "topic_id": "offline-alternatives",
